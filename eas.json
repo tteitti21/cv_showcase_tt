@@ -1,0 +1,24 @@
+{
+  "cli": {
+    "version": ">= 15.0.9"
+  },
+  "build": {
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal"
+    },
+    "preview": {
+      "env": {
+        "EXPO_PUBLIC_ANON_ROOT": "https://placeholder.fi/api/",
+        "EXPO_PUBLIC_ANON_KEYGEN": "asdfsahdagododkfkfkfkfk"
+      },
+      "distribution": "internal"
+    },
+    "production": {
+      "env": {
+        "EXPO_PUBLIC_ANON_ROOT": "https://placeholder.fi/api/",
+        "EXPO_PUBLIC_ANON_KEYGEN": "asdfsahdagododkfkfkfkfk"
+      }
+    }
+  }
+}

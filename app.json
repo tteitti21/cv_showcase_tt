@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "",
+    "platforms": ["ios", "android"],
+    "version": "0.1.1",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "splash": {
+      "image": "./assets/images/splashIcon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "notification": {
+      "icon": "./assets/images/toimari-notification.png",
+      "color": "#ffffff"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/images/toimari-notification.png",
+          "color": "#ffffff"
+        }
+      ],
+      "expo-asset",
+      "expo-font"
+    ],
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "newArchEnabled": true,
+      "buildNumber": "0.1.1",
+      "supportsTablet": true,
+      "bundleIdentifier": "placeholder"
+    },
+    "android": {
+      "newArchEnabled": true,
+      "package": "",
+      "versionCode": 1,
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "SCHEDULE_EXACT_ALARM"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    }
+  }
+}
