@@ -1,6 +1,7 @@
 {
   "expo": {
-    "name": "",
+    "name": "CV Showcase",
+    "slug": "cv-showcase",
     "platforms": ["ios", "android"],
     "version": "0.1.1",
     "orientation": "portrait",
@@ -12,10 +13,6 @@
     },
     "updates": {
       "fallbackToCacheTimeout": 0
-    },
-    "notification": {
-      "icon": "./assets/images/toimari-notification.png",
-      "color": "#ffffff"
     },
     "plugins": [
       [
@@ -30,14 +27,12 @@
     ],
     "assetBundlePatterns": ["**/*"],
     "ios": {
-      "newArchEnabled": true,
       "buildNumber": "0.1.1",
       "supportsTablet": true,
-      "bundleIdentifier": "placeholder"
+      "bundleIdentifier": "com.example.app"
     },
     "android": {
-      "newArchEnabled": true,
-      "package": "",
+      "package": "com.example.cvshowcase",
       "versionCode": 1,
       "permissions": [
         "READ_EXTERNAL_STORAGE",
