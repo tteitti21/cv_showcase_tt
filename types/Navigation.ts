@@ -1,3 +1,4 @@
+import { SetStateAction } from 'react';
 import { quiz } from '../stores/quizStore';
 import { Plan } from './Plan';
 import { Question } from './Questionnaire';
@@ -42,3 +43,14 @@ export type StackParamList = {
   };
   CalendarWeekScreen: undefined;
 };
+
+export type NavigationContextType = {
+  back: (() => void) | null;
+  setBack: React.Dispatch<SetStateAction<(() => void) | null>>;
+  homeWarning: string | null;
+  atHome: boolean;
+  firstOpen: boolean;
+  setHomeWarning: React.Dispatch<SetStateAction<string | null>>;
+  setAtHome: React.Dispatch<SetStateAction<boolean>>;
+  setFirstOpen: React.Dispatch<SetStateAction<boolean>>;
+} | null;

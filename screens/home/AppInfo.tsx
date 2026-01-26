@@ -12,6 +12,7 @@ import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithI
 import { StackScreenProps } from '@react-navigation/stack';
 import { StackParamList } from '../../types/Navigation';
 import { NavigationContext } from '../../navigation/NavigationContext';
+import { NavigationContextType } from '../../types/Navigation.js';
 
 export const AppInfo = ({
   route,
@@ -26,7 +27,7 @@ export const AppInfo = ({
 
   /* Exit function, if not given (first time), navigate to key creation */
   const navigation = useNavigation();
-  const navContext = React.useContext(NavigationContext);
+  const navContext: NavigationContextType = React.useContext(NavigationContext);
 
   /** During the first time app is opened, hides bottom tab temporarily and reactivates it afterwards */
   useFocusEffect(
