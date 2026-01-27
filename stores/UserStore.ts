@@ -53,7 +53,7 @@ class UserStore {
   async setToken(username: string) {
     this.anonKey = CryptoJS.HmacSHA512(
       username,
-      EXPO_PUBLIC_ANON_KEYGEN as any
+      'EXPO_PUBLIC_ANON_KEYGEN as any'
     ).toString(CryptoJS.enc.Hex);
     const temp = this.anonKey;
     return temp;
