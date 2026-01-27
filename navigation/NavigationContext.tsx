@@ -1,4 +1,5 @@
-import React, { SetStateAction } from 'react';
+import React, { SetStateAction, ReactNode } from 'react';
+import { NavigationContextType } from '../types/Navigation.js';
 
 /* Context handling custom navigation states
 When setting back function, note that giving setState a function executes the function and uses
@@ -10,23 +11,12 @@ Setting back function here only changes the behaviour of the bottom tab back but
 phones own button.
 String set as homeWarning is displayed on an Alert to confirm the navigation to home screen. */
 
-type NavigationContextType = {
-  back: (() => void) | null;
-  setBack: React.Dispatch<SetStateAction<(() => void) | null>>;
-  homeWarning: string | null;
-  atHome: boolean;
-  firstOpen: boolean;
-  setHomeWarning: React.Dispatch<SetStateAction<string | null>>;
-  setAtHome: React.Dispatch<SetStateAction<boolean>>;
-  setFirstOpen: React.Dispatch<SetStateAction<boolean>>;
-} | null;
-
 export const NavigationContext =
   React.createContext<NavigationContextType>(null);
 export const NavigationContextProvider = ({
   children,
 }: {
-  children: JSX.Element | JSX.Element[];
+  children: ReactNode;
 }) => {
   const [back, setBack] = React.useState<(() => void) | null>(null);
   const [homeWarning, setHomeWarning] = React.useState<string | null>(null);

@@ -1,12 +1,5 @@
-import {
-  StyleSheet,
-  Text,
-  View,
-  TouchableOpacity,
-  Linking,
-  Image,
-} from 'react-native';
-import { Colors, CommonStyles } from '../../constants';
+import { StyleSheet, Text, View, TouchableOpacity } from 'react-native';
+import { Colors, CommonStyles } from '../../constants/index';
 import ShadedButton from '../../components/common/ShadedButton';
 import React from 'react';
 import Toast from 'react-native-root-toast';
@@ -19,13 +12,13 @@ import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithI
 import { StackScreenProps } from '@react-navigation/stack';
 import { StackParamList } from '../../types/Navigation';
 import { NavigationContext } from '../../navigation/NavigationContext';
-import YoutubePlayer from 'react-native-youtube-iframe';
+import { NavigationContextType } from '../../types/Navigation.js';
 
 export const AppInfo = ({
   route,
 }: StackScreenProps<StackParamList, 'AppInfo'>) => {
   const text =
-    'KIDE –sovellus auttaa sinua seuraamaan hoitosi kulkua ja osallistumaan sen suunnitteluun. ' +
+    'Sovellus auttaa sinua seuraamaan hoitosi kulkua ja osallistumaan sen suunnitteluun. ' +
     'Mittarit antavat tietoa hoidon edistymisestä. Mittausten pohjalta suunnittelette yhdessä ' +
     'ammattilaisen kanssa sinulle sopivat harjoitukset, jotka auttavat saavuttamaan hoidolle asetetut tavoitteet.';
 
@@ -34,7 +27,7 @@ export const AppInfo = ({
 
   /* Exit function, if not given (first time), navigate to key creation */
   const navigation = useNavigation();
-  const navContext = React.useContext(NavigationContext);
+  const navContext: NavigationContextType = React.useContext(NavigationContext);
 
   /** During the first time app is opened, hides bottom tab temporarily and reactivates it afterwards */
   useFocusEffect(
@@ -96,41 +89,38 @@ export const AppInfo = ({
       {/* Privacy policy row, Links */}
       <View style={styles.privacyPolicyWrap}>
         <TouchableOpacity
-          extraButtonProps={{ rippleColor: Colors.white, exclusive: true }}
           onPress={() => {
             setpolicyOpened(true);
-            Linking.openURL('https://omatoimari.fi/data-privacy-mobile');
+            Toast.show('Linkki ei ole käytettävissä', {
+              position: Toast.positions.CENTER,
+            });
+            //Linking.openURL('https://placeholder.fi');
           }}
         >
           <Text style={styles.privacyPolicy}>{'Tietosuojaseloste'}</Text>
         </TouchableOpacity>
         <TouchableOpacity
-          extraButtonProps={{ rippleColor: Colors.white, exclusive: true }}
           onPress={() => {
-            Linking.openURL('https://omatoimari.fi/accessibility-statement');
+            Toast.show('Linkki ei ole käytettävissä', {
+              position: Toast.positions.CENTER,
+            });
+            //Linking.openURL('https://placeholder.fi');
           }}
         >
           <Text style={styles.privacyPolicy}>{'Saavutettavuusseloste'}</Text>
         </TouchableOpacity>
-        {/* <TouchableOpacity extraButtonProps={{rippleColor: Colors.white, exclusive: true}} style={{flexDirection: 'row'}}
-              onPress={() => {
-                setShowVideo(true)
-              }} >
-              <Text style={styles.privacyPolicy}>{"Opasvideo"}</Text>
-              <Image source={require("../../assets/images/icons/triangle.png")} style={styles.iconStyle}/> 
-            </TouchableOpacity> */}
 
         {/*Checkbox */}
         {firstShow && (
           <Checkbox
             value={policyAccepted}
-            disabled={!policyOpened}
+            disabled={false} //!policyOpened
             disabledFunction={() =>
               Toast.show('Lue ensin tietosuojaseloste', {
                 position: Toast.positions.CENTER,
               })
             }
-            onValueChange={(v) => {
+            onValueChange={(v: boolean) => {
               policyAcceptUpdated.current = true;
               setPolicyAccepted(v);
             }}
@@ -146,7 +136,8 @@ export const AppInfo = ({
               eFunction();
               return;
             }
-            if (!policyAccepted) {
+            if (false) {
+              //!policyAccepted
               Toast.show('Sinun on ensin hyväksyttävä tietosuojaseloste', {
                 position: Toast.positions.CENTER,
               });
@@ -156,20 +147,6 @@ export const AppInfo = ({
           }}
         />
       </View>
-      {/* {showVideo && (
-              <View style={{backgroundColor: Colors.white, 
-              height: '100%', alignSelf: 'center', justifyContent: 'center', position: 'absolute'}}>
-                <YoutubePlayer
-                    height={(CommonStyles.screenHeight / 16) * 9}
-                    width={CommonStyles.screenWidth}
-                    play={showVideo ? true : false}
-                    videoId={'NzkZzC61y-Q'}
-                />
-                <View style={{bottom: 30 * CommonStyles.scalableFontRatio, position: 'absolute', alignSelf: 'center'}}>
-                  <ShadedButton text={'Sulje'} onPress={() => setShowVideo(false)}/>
-                </View>
-            </View>
-            )} */}
     </View>
   );
 };
