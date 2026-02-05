@@ -11,7 +11,7 @@ import { Colors } from '../../constants';
 import AuthStore from '../../stores/AuthStore';
 import apiAgent from '../../api/apiAgent';
 import UserStore from '../../stores/UserStore';
-import { OrganizationData } from '../../types/User';
+import type { OrganizationData } from '../../types/User';
 import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithIndicator';
 
 const EnrollScreen = () => {

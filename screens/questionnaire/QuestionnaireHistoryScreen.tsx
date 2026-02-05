@@ -1,10 +1,12 @@
-import React, { FC, useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import type { FC } from 'react';
 import { BackHandler, View, StyleSheet, Text } from 'react-native';
 import _ from 'lodash';
 import { Colors, CommonStyles } from '../../constants';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import QuestionnairePreviewContent from '../../components/Questionnaire/QuestionnairePreviewContent';
-import { QuestionWithAnswer, OldAnswers } from '../../types/Questionnaire';
+import type { QuestionWithAnswer } from '../../types/Questionnaire';
+import type { OldAnswers } from '../../types/Questionnaire';
 import QuestionnairePreviewInfoContent from '../../components/Questionnaire/QuestionnairePreviewInfoContent';
 import { NavigationContext } from '../../navigation/NavigationContext';
 import { useNavigation } from '@react-navigation/native';

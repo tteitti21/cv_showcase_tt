@@ -14,8 +14,8 @@ import { LoadingModal } from '../../components/common';
 import { Colors, CommonStyles } from '../../constants';
 import Hypher from 'hypher';
 import finnish from 'hyphenation.fi';
-import { StackNavigationProp, StackScreenProps } from '@react-navigation/stack';
-import { StackParamList } from '../../types/Navigation';
+import type { StackNavigationProp, StackScreenProps } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 const hypher = new Hypher(finnish);
 

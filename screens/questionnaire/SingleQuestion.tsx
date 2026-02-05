@@ -9,10 +9,10 @@ import QuestionnairePlanTrackingButtons from '../../components/Questionnaire/Que
 import planStore from '../../stores/planStore';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import PlanNewAnswerBottom from '../../components/plan/PlanNewAnswerBottom';
-import NotificationStore, { Permissions } from '../../stores/NotificationStore';
+import NotificationStore, { type Permissions } from '../../stores/NotificationStore';
 import Toast from 'react-native-root-toast';
-import { StackScreenProps } from '@react-navigation/stack';
-import { StackParamList } from '../../types/Navigation';
+import type { StackScreenProps } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 const styles = StyleSheet.create({
   title: {

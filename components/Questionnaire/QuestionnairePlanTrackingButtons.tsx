@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import RNDateTimePicker, {
-  DateTimePickerEvent,
+  type DateTimePickerEvent,
 } from '@react-native-community/datetimepicker';
 import {
   Text,

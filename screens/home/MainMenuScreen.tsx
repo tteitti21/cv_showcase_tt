@@ -15,8 +15,8 @@ import PlanStore from '../../stores/planStore';
 //import apiAgent from '../../api/apiAgent';
 import { TouchableOpacity } from 'react-native-gesture-handler';
 import ResponseQueueStore from '../../stores/ResponseQueueStore';
-import { StackParamList } from '../../types/Navigation';
-import { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
+import type { StackNavigationProp } from '@react-navigation/stack';
 
 interface Props {
   icon: any;

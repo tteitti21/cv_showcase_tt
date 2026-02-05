@@ -26,7 +26,7 @@ import {
   Animated,
 } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
-import { ViewStyle } from 'react-native';
+import type { ViewStyle } from 'react-native';
 
 interface SelectListProps {
   setSelected: Function;

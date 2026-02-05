@@ -4,7 +4,8 @@ blocks the notification channel, but doesn't cancel the notifications. */
 
 import * as Notifications from 'expo-notifications';
 import { action, makeObservable, observable } from 'mobx';
-import { Plan, NotificationWeekdayObject } from '../types/Plan';
+import type { Plan } from '../types/Plan';
+import type { NotificationWeekdayObject } from '../types/Plan';
 import { Platform } from 'react-native';
 
 interface ReRoute {

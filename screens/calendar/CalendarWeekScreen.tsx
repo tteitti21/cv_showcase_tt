@@ -6,7 +6,7 @@ import 'moment/locale/fi';
 import { observer } from 'mobx-react-lite';
 import planStore from '../../stores/planStore';
 import practiceStore from '../../stores/practiceStore';
-import { PracticeTopic } from '../../types/Plan';
+import type { PracticeTopic } from '../../types/Plan';
 import WeekCalendar from '../../components/calendar/WeekCalendar';
 import Agenda from '../../components/calendar/Agenda';
 import { LogoCommon, LoadingOrScreen } from '../../components/common';

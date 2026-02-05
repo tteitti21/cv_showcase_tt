@@ -1,11 +1,12 @@
 // Suunnitelman laadinta: goal fields
 
 import React from 'react';
-import { Text, View, ViewStyle, StyleSheet } from 'react-native';
+import type { ViewStyle } from 'react-native';
+import { Text, View, StyleSheet } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
-import { Plan } from '../../types/Plan';
+import type { Plan } from '../../types/Plan';
 import QuestionnairePlanTabContent from './QuestionnairePlanTabContent';
-import {
+import type {
   deleteAction,
   deleteActionWithValue,
   editAction,

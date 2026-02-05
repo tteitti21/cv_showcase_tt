@@ -1,6 +1,6 @@
 import React from 'react';
 import { View, Text, StyleSheet, Image } from 'react-native';
-import { question } from '../../stores/quizStore';
+import type { question } from '../../stores/quizStore';
 import { Colors, CommonStyles } from '../../constants';
 
 const correctIcon = require('../../assets/images/icons/correctIcon.png');

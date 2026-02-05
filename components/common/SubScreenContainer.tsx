@@ -1,5 +1,6 @@
-import React, { useLayoutEffect } from 'react';
-import { ScrollView, Text, View, ViewStyle } from 'react-native';
+import React, { useLayoutEffect, type ReactNode } from 'react';
+import { ScrollView, Text, View } from 'react-native';
+import type { ViewStyle } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { FontAwesome5 } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
@@ -11,7 +12,7 @@ interface props {
   disableScroll?: boolean;
   icon?: string;
   disableHorizontalPadding?: boolean;
-  children?: JSX.Element | JSX.Element[];
+  children?: ReactNode;
   style?: ViewStyle;
 }
 

@@ -7,14 +7,15 @@ import { View, StyleSheet, Text, BackHandler } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { LogoCommon } from '../../components/common';
 import QuestionArea from '../../components/quiz/questionArea';
-import { quiz } from '../../stores/quizStore';
+import type { quiz } from '../../stores/quizStore';
 import { NavigationContext } from '../../navigation/NavigationContext';
 import { CommonStyles } from '../../constants';
 import ReviewButton from '../../components/quiz/ReviewButton';
 import { Colors } from '../../constants';
 import QuizReviewButton from '../../components/quiz/QuizReviewButton';
-import { StackParamList } from '../../types/Navigation';
-import { StackNavigationProp, StackScreenProps } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackScreenProps } from '@react-navigation/stack';
 import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithIndicator';
 
 /* show the results but no individual answers,

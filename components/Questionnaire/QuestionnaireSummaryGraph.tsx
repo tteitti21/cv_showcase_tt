@@ -4,7 +4,7 @@ import _ from 'lodash';
 import { CommonStyles } from '../../constants';
 import { SummaryButtonBars } from '../common';
 import { ScalingMultipliers as SM } from '../../constants';
-import { QuestionWithAnswer } from '../../types/Questionnaire';
+import type { QuestionWithAnswer } from '../../types/Questionnaire';
 import { ScrollViewWithIndicator } from '../common/ScrollViewWithIndicator';
 
 interface DataPiece {

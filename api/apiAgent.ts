@@ -2,15 +2,19 @@
 import axios from 'axios';
 import { isEmpty } from 'lodash';
 import NetInfo from '@react-native-community/netinfo';
-import {
+import type {
   AnswersPostRequestBody,
   OldAnswers,
   Question,
   SavedAnswer,
   Survey as SurveyType,
 } from '../types/Questionnaire';
-import { DatabankCard } from '../types/DataBank';
-import { OrganizationData, UserData, OrganizationType } from '../types/User';
+import type { DatabankCard } from '../types/DataBank';
+import type {
+  OrganizationData,
+  UserData,
+  OrganizationType,
+} from '../types/User';
 
 const EXPO_PUBLIC_ANON_ROOT = process.env.EXPO_PUBLIC_ANON_ROOT;
 

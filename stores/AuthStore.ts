@@ -2,7 +2,7 @@
 import { action, makeObservable, runInAction } from 'mobx';
 import apiAgent from '../api/apiAgent';
 import UserStore from './UserStore';
-import { OrganizationType } from '../types/User';
+import type { OrganizationType } from '../types/User';
 
 class AuthStore {
   constructor() {

@@ -3,7 +3,7 @@ import _ from 'lodash';
 import { StyleSheet, Text, View } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
 import QuestionnaireSummaryGraph from './QuestionnaireSummaryGraph';
-import { QuestionWithAnswer } from '../../types/Questionnaire';
+import type { QuestionWithAnswer } from '../../types/Questionnaire';
 import { ScalingMultipliers as SM } from '../../constants';
 import { ScrollViewWithIndicator } from '../common/ScrollViewWithIndicator';
 

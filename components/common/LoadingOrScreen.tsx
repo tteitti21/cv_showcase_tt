@@ -1,11 +1,12 @@
 import React, { useEffect, useState } from 'react';
+import type { ReactNode } from 'react';
 import { ActivityIndicator, Text, View } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
 
 interface props {
   startAsync: (() => Promise<any>) | (() => void);
   showError?: boolean;
-  children: JSX.Element | (JSX.Element | boolean)[];
+  children: ReactNode;
 }
 
 export default function LoadingOrScreen({

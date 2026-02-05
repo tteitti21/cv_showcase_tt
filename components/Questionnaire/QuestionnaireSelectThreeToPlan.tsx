@@ -3,7 +3,7 @@ import _ from 'lodash';
 import { StyleSheet, Text, View, TouchableOpacity, Alert } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
 import { useState } from 'react';
-import { FC } from 'react';
+import type { FC } from 'react';
 import ProgressBarButton from './ProgressBarButton';
 import CheckBox from '../common/Checkbox';
 import { ScrollViewWithIndicator } from '../common/ScrollViewWithIndicator';

@@ -1,6 +1,7 @@
 /* eslint-disable import/extensions */
 /* eslint-disable import/no-unresolved */
-import React, { FC, useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
+import type { FC } from 'react';
 import { StyleSheet, View, BackHandler, Alert } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { LoadingOrScreen, LogoCommon } from '../../components/common';
@@ -11,20 +12,20 @@ import QuestionnairePlanContent from '../../components/Questionnaire/Questionnai
 import QuestionnairePreviewInfoContent from '../../components/Questionnaire/QuestionnairePreviewInfoContent';
 import QuestionnaireSelectThreeToPlan from '../../components/Questionnaire/QuestionnaireSelectThreeToPlan';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
-import {
+import type {
   Question,
   QuestionWithAnswer,
   OldAnswers,
   OldAnswer,
 } from '../../types/Questionnaire';
-import { Plan } from '../../types/Plan';
+import type { Plan } from '../../types/Plan';
 import QuestionnaireAnswerInfo from '../../components/Questionnaire/QuestionnaireAnswerInfo';
 import QuestionnaireSummaryInfo from '../../components/Questionnaire/QuestionnaireSummaryInfo';
 import QuestionnairePlanInfo from '../../components/Questionnaire/QuestionnairePlanInfo';
 import QuestionnaireModal from '../../components/Questionnaire/QuestionnaireModal';
 import planStore from '../../stores/planStore';
 import { NavigationContext } from '../../navigation/NavigationContext';
-import { increment } from '../../types/Util';
+import type { increment } from '../../types/Util';
 import Toast from 'react-native-root-toast';
 
 /* content type determines the view shown to the user:
