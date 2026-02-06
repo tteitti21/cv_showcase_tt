@@ -12,19 +12,19 @@ interface props {
   button?: boolean;
 }
 
-const surveyIcon = require('../../assets/images/icons/survey.png');
-const mainIcon = require('../../assets/images/page-logo-2.png');
-const databankIcon = require('../../assets/images/icons/databank.png');
-const planIcon = require('../../assets/images/icons/plan.png');
-const calendarIcon = require('../../assets/images/icons/calendar.png');
-const exerciseIcon = require('../../assets/images/icons/quiz.png');
-const profileIcon = require('../../assets/images/icons/profile.png');
-const healthIcon = require('../../assets/images/icons/health.png');
-const mentalityIcon = require('../../assets/images/icons/mentality.png');
-const everydaycontrolIcon = require('../../assets/images/icons/everydaycontrol.png');
-const financeIcon = require('../../assets/images/icons/finance.png');
-const performanceIcon = require('../../assets/images/icons/performance.png');
-const socialIcon = require('../../assets/images/icons/social.png');
+import surveyIcon from '../../assets/images/icons/survey.png';
+import mainIcon from '../../assets/images/page-logo-2.png';
+import databankIcon from '../../assets/images/icons/databank.png';
+import planIcon from '../../assets/images/icons/plan.png';
+import calendarIcon from '../../assets/images/icons/calendar.png';
+import exerciseIcon from '../../assets/images/icons/quiz.png';
+import profileIcon from '../../assets/images/icons/profile.png';
+import healthIcon from '../../assets/images/icons/health.png';
+import mentalityIcon from '../../assets/images/icons/mentality.png';
+import everydaycontrolIcon from '../../assets/images/icons/everydaycontrol.png';
+import financeIcon from '../../assets/images/icons/finance.png';
+import performanceIcon from '../../assets/images/icons/performance.png';
+import socialIcon from '../../assets/images/icons/social.png';
 
 const icons = {
   survey: surveyIcon,

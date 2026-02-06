@@ -6,6 +6,7 @@ import type {
   AnswersPostRequestBody,
   OldAnswers,
   SavedAnswer,
+  DetailedOldAnswer,
 } from '../types/Questionnaire';
 //import apiAgent from '../api/apiAgent';
 import ResponseQueueStore from './ResponseQueueStore';
@@ -59,7 +60,7 @@ class QuestionnaireStore {
     try {
       // TODO, restore when backend is implemented
       //const data = await apiAgent.Survey.getSurveyData();
-      if (!data || !data[0].active) throw new Error();
+      if (!data || !data[0]?.active) throw new Error();
       this.survey = { ...data[0], fetchedAt: new Date().toISOString() };
     } catch (error) {
       this.deleteUserData();
@@ -205,7 +206,7 @@ class QuestionnaireStore {
           questionWithAnswers.answers.sort(
             (a, b) =>
               new Date(a.createdAt).getTime() - new Date(b.createdAt).getTime()
-          )[questionWithAnswers.answers.length - 1],
+          )[questionWithAnswers.answers.length - 1] as DetailedOldAnswer,
         ],
       });
     });

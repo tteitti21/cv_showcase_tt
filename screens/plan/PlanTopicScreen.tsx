@@ -36,9 +36,9 @@ const PlanTopicScreen = () => {
         let lastAnswer: number;
         try {
           lastAnswer =
-            previousAnswers.find(
+            (previousAnswers.find(
               (questionWithAnswers) => questionWithAnswers.questionId == q.id
-            )?.answers[0].answer || 5;
+            )?.answers?.[0]?.answer as number) || 5;
         } catch (e) {
           lastAnswer = 5;
         }
@@ -58,10 +58,10 @@ const PlanTopicScreen = () => {
           let lastAnswer: number;
           try {
             lastAnswer =
-              previousAnswers.find(
+              (previousAnswers.find(
                 (questionWithAnswers) =>
                   questionWithAnswers.questionId == p.questionId
-              )?.answers[0].answer || 5;
+              )?.answers?.[0]?.answer as number) || 5;
           } catch (e) {
             lastAnswer = 5;
           }
@@ -119,8 +119,8 @@ const PlanTopicScreen = () => {
       let startValue: number;
       try {
         startValue =
-          lastAnswers.find((q) => q.questionId == questionForTopic.id)
-            ?.answers[0].answer || 5;
+          (lastAnswers.find((q) => q.questionId == questionForTopic.id)
+            ?.answers?.[0]?.answer as number) || 5;
       } catch (e) {
         startValue = 5;
       }

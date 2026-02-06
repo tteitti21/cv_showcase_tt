@@ -61,7 +61,7 @@ const QuestionnairePreviewInfoContent = (props: props) => {
                     >
                       {'Kaikki vastaukset'}
                     </Text>
-                    {props.infoCategoryData[1].map(
+                    {props.infoCategoryData[1]?.map(
                       (element: QuestionWithAnswer, index: number) => (
                         <View style={{ borderBottomWidth: 1 }} key={index}>
                           <QuestionnaireHistoryList

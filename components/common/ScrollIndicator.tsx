@@ -6,16 +6,16 @@ const arrow = require('../../assets/images/selectList/chevronWhite.png');
 interface Props {
   jumpAnim: Animated.Value;
   fadeAnim: Animated.Value;
-  left?: string;
-  top?: string;
+  left?: `${number}%`;
+  top?: `${number}%`;
   color?: string;
 }
 
 const ScrollIndicator: React.FC<Props> = ({
   jumpAnim,
   fadeAnim,
-  left = '90%',
-  top = '90%',
+  left = '90%' as const,
+  top = '90%' as const,
   color = '#51ADA8',
 }) => {
   return (

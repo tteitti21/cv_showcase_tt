@@ -62,8 +62,8 @@ function ProfileScreen() {
     if (result.canceled) {
       return;
     }
-    UserStore.setImage(result.assets[0].uri);
-    setImage(result.assets[0].uri);
+    UserStore.setImage(result.assets[0]?.uri as string);
+    setImage(result.assets[0]?.uri as string);
   };
 
   const showAlert = () => {

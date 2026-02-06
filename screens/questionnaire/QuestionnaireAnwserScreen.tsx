@@ -201,13 +201,13 @@ const QuestionnaireAnwserScreen: FC = () => {
         const filteredData: OldAnswers[] = tempLastQuestionnaireData.filter(
           (answer: OldAnswers) =>
             answer.questionId ===
-            questionnaireAnwsers[currentQuestionNumber - 1].id
+            questionnaireAnwsers[currentQuestionNumber - 1]?.id
         );
         /* if there were previous answers, set the last answer from the
         array to be the previous answer */
         if (filteredData[0]) {
           setpreviousAnswer(
-            filteredData[0].answers[filteredData[0].answers.length - 1].answer
+            filteredData[0].answers[filteredData[0].answers.length - 1]?.answer
           );
         } else {
           setpreviousAnswer(null);
@@ -224,11 +224,11 @@ const QuestionnaireAnwserScreen: FC = () => {
         const filteredData: OldAnswers[] = tempLastQuestionnaireData.filter(
           (answer: OldAnswers) =>
             answer.questionId ===
-            questionnaireAnwsers[currentQuestionNumber + 1].id
+            questionnaireAnwsers[currentQuestionNumber + 1]?.id
         );
         if (filteredData[0]) {
           setpreviousAnswer(
-            filteredData[0].answers[filteredData[0].answers.length - 1].answer
+            filteredData[0].answers[filteredData[0].answers.length - 1]?.answer
           );
         } else {
           setpreviousAnswer(null);
@@ -372,11 +372,11 @@ const QuestionnaireAnwserScreen: FC = () => {
 
     /* Check if current plan is empty */
     const cPlan = fullPlan[currentPlanIndex];
-    if (!planStore.isPlanEmpty(cPlan)) return;
+    if (!planStore.isPlanEmpty(cPlan as Plan)) return;
 
     /* Look for previous version of the plan, check that it is not empty */
     const oPlan = planStore.planArchive.find(
-      (p) => p.questionId == cPlan.questionId
+      (p) => p.questionId == cPlan?.questionId
     );
     if (!oPlan) return;
     if (planStore.isPlanEmpty(oPlan)) return;
@@ -448,8 +448,8 @@ const QuestionnaireAnwserScreen: FC = () => {
       );
       if (qPrevious) {
         if (qPrevious.answers.length > 0)
-          previousAnswer =
-            qPrevious.answers[qPrevious.answers.length - 1].answer;
+          previousAnswer = qPrevious.answers[qPrevious.answers.length - 1]
+            ?.answer as number;
       }
 
       const questionWithAnswer: QuestionWithAnswer = {
@@ -509,14 +509,14 @@ const QuestionnaireAnwserScreen: FC = () => {
       set the last answer as previous answer */
       const firstQuestionsPreviousAnswers: OldAnswers[] =
         previousAnswersCopy.filter(
-          (answer: OldAnswers) => answer.questionId === questionsCopy[0].id
+          (answer: OldAnswers) => answer.questionId === questionsCopy[0]?.id
         );
 
       if (firstQuestionsPreviousAnswers[0]) {
         setpreviousAnswer(
           firstQuestionsPreviousAnswers[0].answers[
             firstQuestionsPreviousAnswers[0].answers.length - 1
-          ].answer
+          ]?.answer as number
         );
       } else {
         setpreviousAnswer(null);

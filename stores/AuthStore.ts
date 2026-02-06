@@ -1,6 +1,4 @@
-/* eslint-disable no-console */
 import { action, makeObservable, runInAction } from 'mobx';
-import apiAgent from '../api/apiAgent';
 import UserStore from './UserStore';
 import type { OrganizationType } from '../types/User';
 

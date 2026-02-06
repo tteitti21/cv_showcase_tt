@@ -74,10 +74,10 @@ const QuestionnaireSummaryGraph = (props: props) => {
             {data.map((element: DataPiece, index: number) => (
               <SummaryButtonBars
                 key={index}
-                label={labels[index]}
+                label={labels[index] as string}
                 data={element}
                 props={props}
-                topic={categoryArr[labels[index].slice(3)]}
+                topic={(categoryArr[labels[index]?.slice(3) ?? ''] ?? []) as QuestionWithAnswer[]}
               ></SummaryButtonBars>
             ))}
           </ScrollViewWithIndicator>

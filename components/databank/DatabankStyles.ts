@@ -1,6 +1,5 @@
 /* Common styles for databank contents */
 import { StyleSheet, Dimensions } from 'react-native';
-import { ScalingMultipliers as SM } from '../../constants';
 const { width } = Dimensions.get('window');
 import { CommonStyles, Colors } from '../../constants';
 

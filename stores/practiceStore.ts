@@ -66,8 +66,8 @@ class PracticeStore {
       } else {
         /* else generate new event to display based on plans. */
         for (const plan of plans) {
-          if (plan.practiceDays.includes(SHORT_DAYS[day])) {
-            emptyWeek[date].push({
+          if (plan.practiceDays.includes(SHORT_DAYS[day] as ShortWeekDay)) {
+            emptyWeek[date]?.push({
               title: plan.title,
               practices: plan.changePlans.map((practice) => ({
                 practice: practice.practise,
@@ -133,7 +133,7 @@ class PracticeStore {
       const day = SHORT_DAYS[new Date(Date.now()).getDay()];
 
       for (const plan of plans) {
-        if (plan.practiceDays.includes(day)) {
+        if (plan.practiceDays.includes(day as ShortWeekDay)) {
           practiceDay.practiceTopics.push({
             title: plan.title,
             practices: plan.changePlans.map((practice) => ({
@@ -211,7 +211,9 @@ class PracticeStore {
     if (daysBetween > 0) {
       for (let i = 0; i < daysBetween; i++) {
         lastPracticeDay.add(1, 'd');
-        const shortDay: ShortWeekDay = SHORT_DAYS[lastPracticeDay.day()];
+        const shortDay: ShortWeekDay = SHORT_DAYS[
+          lastPracticeDay.day()
+        ] as ShortWeekDay;
 
         const pastPracticeDay: PracticeDay = {
           date: lastPracticeDay.format(DATE_FORMAT_CODE),
