@@ -37,16 +37,21 @@ const QuestionnaireHistoryScreen: FC<any> = () => {
       questionnaireAnwsers.length === 0
     ) {
       const allPreviousAnswers: OldAnswers[] = QuestionnaireStore.savedData;
-      const formattedData = allPreviousAnswers.map((question) => {
-        return {
-          id: question.questionId,
-          question: question.question,
-          title: question.title,
-          answer: question.answers[question.answers.length - 1].answer,
-          createdAt: question.answers[question.answers.length - 1].createdAt,
-          updatedAt: question.answers[question.answers.length - 1].createdAt,
-        };
-      });
+      const formattedData = allPreviousAnswers
+        .map((question) => {
+          return {
+            id: question.questionId,
+            question: question.question,
+            title: question.title,
+            answer: question.answers[question.answers.length - 1]?.answer,
+            createdAt: question.answers[question.answers.length - 1]?.createdAt,
+            updatedAt: question.answers[question.answers.length - 1]?.createdAt,
+          };
+        })
+        .filter((item) => item.answer !== undefined) as Omit<
+        QuestionWithAnswer,
+        'questionPresentation'
+      >[];
       setquestionnaireAnwsers(formattedData);
       setContentType('Summary');
     }

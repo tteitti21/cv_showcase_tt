@@ -111,7 +111,7 @@ function MainQuestionnaireScreen() {
                           const previousAnswerValue =
                             QuestionnaireStore.savedData
                               .find((q) => q.questionId == plan.questionId)
-                              ?.answers.slice(-1)[0].answer;
+                              ?.answers.slice(-1)[0]?.answer;
                           navigation.navigate('SingleSurvey', {
                             previousAnswer: toJS(previousAnswerValue),
                             question: toJS(question),

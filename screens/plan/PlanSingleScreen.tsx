@@ -82,7 +82,7 @@ const PlanSingleScreen = ({
   const savePlans = async () => {
     /* save new plans to planstore and reset navigation stack
     to force new plans to be updated on planmainscreen */
-    await PlanStore.updatePlans(newPlan[0]);
+    await PlanStore.updatePlans(newPlan[0] as Plan);
     await PlanStore.createReminderNotifications();
     await PlanStore.createTrackingNotifications();
     navigation.reset({
@@ -128,10 +128,10 @@ const PlanSingleScreen = ({
             const question = lastAnswers.find(
               (q) => q.questionId == archivedPlan.questionId
             );
-            if (question) {
-              if (question.answers.length > 0)
-                archivedPlan.startValue =
-                  question.answers[question.answers.length - 1].answer;
+            if (question?.answers && question.answers.length > 0) {
+              archivedPlan.startValue = question.answers?.[
+                question.answers.length - 1
+              ]?.answer as number;
             }
             setNewPlan([archivedPlan]);
           },
@@ -151,7 +151,7 @@ const PlanSingleScreen = ({
           onPress={() => {
             Alert.alert(
               'Haluatko varmasti poistaa suunnitelman:',
-              `${newPlan[0].title}?`,
+              `${newPlan[0]?.title}?`,
               [
                 {
                   text: 'Peruuta',
@@ -197,7 +197,7 @@ const PlanSingleScreen = ({
     </>
   ) : (
     <PlanDeleting
-      plan={newPlan[0]}
+      plan={newPlan[0] as Plan}
       afterDelete={() =>
         navigation.reset({
           index: 1,

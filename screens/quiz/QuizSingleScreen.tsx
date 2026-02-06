@@ -14,7 +14,10 @@ import { LoadingModal } from '../../components/common';
 import { Colors, CommonStyles } from '../../constants';
 import Hypher from 'hypher';
 import finnish from 'hyphenation.fi';
-import type { StackNavigationProp, StackScreenProps } from '@react-navigation/stack';
+import type {
+  StackNavigationProp,
+  StackScreenProps,
+} from '@react-navigation/stack';
 import type { StackParamList } from '../../types/Navigation';
 
 const hypher = new Hypher(finnish);
@@ -147,7 +150,7 @@ const QuizSingleScreen = ({
                   android_hyphenationFrequency="full"
                 >
                   {hypher.hyphenateText(
-                    quiz?.questions[currentQuestionNumber].question
+                    quiz?.questions[currentQuestionNumber]?.question
                   )}
                 </Text>
               </View>
@@ -157,7 +160,7 @@ const QuizSingleScreen = ({
           {/* Checkbox area */}
           <View style={{ flex: 0.7 }}>
             <QuizSurveyContent
-              key={quiz?.questions[currentQuestionNumber].questionId}
+              key={quiz?.questions[currentQuestionNumber]?.questionId}
               quizId={quiz?.quizId}
               question={quiz?.questions[currentQuestionNumber]}
               index={getQuestionIndex()}

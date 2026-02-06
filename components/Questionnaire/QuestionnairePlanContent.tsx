@@ -9,7 +9,9 @@ import QuestionnairePlanTab from './QuestionnairePlanTab';
 import type { editAction } from '../../types/Questionnaire';
 import type { deleteAction, editActionString } from '../../types/Questionnaire';
 import QuestionnairePlanTrackingButtons from './QuestionnairePlanTrackingButtons';
-import NotificationStore, { type Permissions } from '../../stores/NotificationStore';
+import NotificationStore, {
+  type Permissions,
+} from '../../stores/NotificationStore';
 import ButtonWithIcon from '../common/ButtonWithIcon';
 import { FontAwesome } from '@expo/vector-icons';
 import { TouchableOpacity } from 'react-native-gesture-handler';
@@ -95,6 +97,8 @@ const QuestionnairePlanContent = (props: props) => {
 
   const planChangeHandler = (val: editAction, planIndex: number) => {
     const fullPlanCopy = props.fullPlan;
+    if (!fullPlanCopy[planIndex]) return;
+
     if (val.title === 'practiceDays') {
       // replace previous practiseDays array with a new array
       fullPlanCopy[planIndex][val.title] = val.value;
@@ -125,6 +129,8 @@ const QuestionnairePlanContent = (props: props) => {
   // Delete a subplan from a plan array
   const deletePlanHandler = (val: deleteAction, planIndex: number) => {
     const updatedPlan = props.fullPlan;
+    if (!updatedPlan[planIndex]) return;
+    
     if (val.title == 'practiceDays') {
       updatedPlan[planIndex][val.title] = updatedPlan[planIndex][
         val.title
@@ -168,7 +174,7 @@ const QuestionnairePlanContent = (props: props) => {
                   props={props}
                   planIndex={props.planIndex ? props.planIndex : planIndex}
                   element={element}
-                  fullPlan={props.fullPlan[planIndex]}
+                  fullPlan={props.fullPlan[planIndex] as Plan}
                   changePlan={(val: editAction) =>
                     planChangeHandler(val, planIndex)
                   }
@@ -230,7 +236,7 @@ const QuestionnairePlanContent = (props: props) => {
                 {planIndex == props.currentPlanIndex && (
                   <QuestionnairePlanTrackingButtons
                     previousReminderDate={
-                      props.fullPlan[planIndex].trackingDate
+                      props.fullPlan[planIndex]?.trackingDate
                     }
                     changePlan={(val: editActionString) =>
                       handlerMiddleware(val)

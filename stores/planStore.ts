@@ -376,7 +376,7 @@ class PlanStore {
         )?.answers;
         if (!pAnswers || pAnswers.length == 0)
           throw new Error('No previous answers found');
-        const pAnswer = pAnswers[pAnswers.length - 1].answer;
+        const pAnswer = pAnswers[pAnswers.length - 1]?.answer;
         plan.endValue = pAnswer;
       } catch (e) {
         console.log(

@@ -39,13 +39,15 @@ const PlanDeleting = ({ plan, afterDelete }: props) => {
   /** Get previous answer value of the topic if found. */
   const getPreviousAnswer = async () => {
     try {
-      const fetchedPreviousAnswer = (
-        await QuestionnaireStore.getLastAnswers()
-      ).filter((answer) => plan.questionId == answer.questionId)[0].answers[0]
-        .answer;
+      const answers = await QuestionnaireStore.getLastAnswers();
+      const filtered = answers.filter((answer) => plan.questionId == answer.questionId);
+      const fetchedPreviousAnswer = filtered[0]?.answers?.[0]?.answer;
 
-      setPreviousAnswer(fetchedPreviousAnswer);
-      return fetchedPreviousAnswer;
+      if (fetchedPreviousAnswer !== undefined) {
+        setPreviousAnswer(fetchedPreviousAnswer);
+        return fetchedPreviousAnswer;
+      }
+      return 5;
     } catch (error) {
       return 5;
     }

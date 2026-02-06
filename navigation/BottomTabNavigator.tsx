@@ -26,7 +26,7 @@ export default function BottomTabs() {
       Kehitys: 'trending-up-outline',
       Kalenteri: 'calendar-outline',
       Profiili: 'person-outline',
-    };
+    } as const;
 
     return (
       <View style={styles.tabContainer}>
@@ -71,7 +71,7 @@ export default function BottomTabs() {
               ]}
             >
               <Ionicons
-                name={icons[route.name]}
+                name={icons[route.name as keyof typeof icons]}
                 size={24}
                 color={isActive ? '#007AFF' : 'gray'}
               />

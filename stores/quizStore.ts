@@ -1061,8 +1061,8 @@ class QuizStore {
     for (let i = 0; i < array.length; i += 1) {
       ind1 = Math.floor(Math.random() * array.length);
       ind2 = Math.floor(Math.random() * array.length);
-      temp = array[ind1];
-      array[ind1] = array[ind2];
+      temp = array[ind1] as question | answer;
+      array[ind1] = array[ind2] as question | answer;
       array[ind2] = temp;
     }
   }
@@ -1088,12 +1088,17 @@ class QuizStore {
       const randomQuestion =
         allQuestions[Math.floor(Math.random() * allQuestions.length)];
 
+      if (!randomQuestion) break;
+
       allQuestions = allQuestions.filter(
         (question) => question !== randomQuestion
       );
       randomQuestions.push({
-        ...randomQuestion,
         questionId: i,
+        question: randomQuestion.question,
+        answers: randomQuestion.answers,
+        userAnswer: randomQuestion.userAnswer,
+        correctAnswer: randomQuestion.correctAnswer,
       });
     }
     return randomQuestions;

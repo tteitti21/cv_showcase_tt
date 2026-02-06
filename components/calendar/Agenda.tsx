@@ -64,11 +64,14 @@ function Agenda({ events, thisWeek, setEvents }: props) {
 
   //Scrolls automatically to today when calendar is opened
   function handleAutoScroll() {
-    todaysCoordinate.current = coordinatesRef.current[indexRef.current];
-    ref?.scrollTo({
-      y: coordinatesRef.current[indexRef.current],
-      animated: true,
-    });
+    const coordinate = coordinatesRef.current[indexRef.current];
+    if (coordinate !== undefined) {
+      todaysCoordinate.current = coordinate;
+      ref?.scrollTo({
+        y: coordinate,
+        animated: true,
+      });
+    }
   }
 
   /* Component for checkbox and practise text */
@@ -136,7 +139,7 @@ function Agenda({ events, thisWeek, setEvents }: props) {
 
         <View style={[styles.day, today && styles.dayToday]}>
           {/* Text for day where no practises are added */}
-          {events[dateString].length == 0 && (
+          {events[dateString]?.length == 0 && (
             <Text
               maxFontSizeMultiplier={1.2}
               minimumFontScale={1}
@@ -149,7 +152,7 @@ function Agenda({ events, thisWeek, setEvents }: props) {
             </Text>
           )}
 
-          {events[dateString].map((topic) => (
+          {events[dateString]?.map((topic) => (
             <View
               style={styles.topicWrapper}
               key={`${dateString}${topic.title}`}

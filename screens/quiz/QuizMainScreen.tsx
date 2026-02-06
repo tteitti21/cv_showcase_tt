@@ -42,7 +42,7 @@ const QuizMainScreen = () => {
 
   /** Resets each question and then navigates to the screen */
   const quizRouter = (index: number) => {
-    quizzes[index].questions.forEach(
+    quizzes[index]?.questions.forEach(
       (question) => (question.userAnswer = null)
     );
     const quiz = quizzes[index];

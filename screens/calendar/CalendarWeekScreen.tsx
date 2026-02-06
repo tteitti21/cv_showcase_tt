@@ -43,7 +43,9 @@ function CalendarWeekScreen() {
     const thisWeek = Object.keys(events).includes(today);
     setThisweek(thisWeek);
     if (thisWeek && practiceStore.todaysPracticeDay) {
-      practiceStore.todaysPracticeDay.practiceTopics = events[today];
+      practiceStore.todaysPracticeDay.practiceTopics = events[
+        today
+      ] as PracticeTopic[];
       practiceStore.savePracticeDay();
     }
   }, [events]);
