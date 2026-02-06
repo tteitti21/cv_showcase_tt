@@ -39,6 +39,8 @@ class NotificationStore {
         shouldShowAlert: true,
         shouldPlaySound: false,
         shouldSetBadge: true,
+        shouldShowBanner: true,
+        shouldShowList: true,
       }),
     });
   };
@@ -138,7 +140,10 @@ class NotificationStore {
             planQuestionId: plan.questionId,
           },
         },
-        trigger: { date: formattedDate },
+        trigger: {
+          type: Notifications.SchedulableTriggerInputTypes.DATE,
+          date: formattedDate,
+        },
       });
       return id;
     }
@@ -183,7 +188,10 @@ class NotificationStore {
             route: 'QuestionnaireAnwserScreen',
           },
         },
-        trigger: { date: notificationDate },
+        trigger: {
+          type: Notifications.SchedulableTriggerInputTypes.DATE,
+          date: notificationDate,
+        },
       });
       return { id: id, date: notificationDate };
     } catch (error) {
@@ -221,6 +229,7 @@ class NotificationStore {
           },
         },
         trigger: {
+          type: Notifications.SchedulableTriggerInputTypes.CALENDAR,
           hour: hours,
           minute: minutes,
           repeats: true,
