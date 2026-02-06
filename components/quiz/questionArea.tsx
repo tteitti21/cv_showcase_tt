@@ -3,8 +3,8 @@ import { View, Text, StyleSheet, Image } from 'react-native';
 import type { question } from '../../stores/quizStore';
 import { Colors, CommonStyles } from '../../constants';
 
-const correctIcon = require('../../assets/images/icons/correctIcon.png');
-const faultyIcon = require('../../assets/images/icons/faultyIcon.png');
+import correctIcon from '../../assets/images/icons/correctIcon.png';
+import faultyIcon from '../../assets/images/icons/faultyIcon.png';
 
 const QuestionArea = ({
   question,
