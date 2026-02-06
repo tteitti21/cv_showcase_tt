@@ -1,7 +1,8 @@
-import React, { FC, useState } from 'react';
+import React, { useState } from 'react';
+import type { FC } from 'react';
 import { View, Text, ScrollView, StyleSheet } from 'react-native';
 import { TouchableOpacity } from 'react-native-gesture-handler';
-import { question } from '../../stores/quizStore';
+import type { question } from '../../stores/quizStore';
 import { Colors, CommonStyles } from '../../constants';
 import CheckBox from '../common/Checkbox';
 

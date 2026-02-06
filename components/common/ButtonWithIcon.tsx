@@ -1,12 +1,6 @@
 import React from 'react';
-import {
-  LayoutChangeEvent,
-  Text,
-  TextStyle,
-  TouchableOpacity,
-  View,
-  ViewStyle,
-} from 'react-native';
+import type { LayoutChangeEvent, TextStyle, ViewStyle } from 'react-native';
+import { Text, TouchableOpacity, View } from 'react-native';
 import { FontAwesome5 } from '@expo/vector-icons';
 import { Colors, CommonStyles } from '../../constants';
 

@@ -6,14 +6,14 @@ import { View, StyleSheet, Alert, BackHandler } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { LogoCommon } from '../../components/common';
 import PlanStore from '../../stores/planStore';
-import { Plan } from '../../types/Plan';
+import type { Plan } from '../../types/Plan';
 import QuestionnairePlanContent from '../../components/Questionnaire/QuestionnairePlanContent';
 import ProgressBarButton from '../../components/Questionnaire/ProgressBarButton';
 import PlanDeleting from '../../components/plan/PlanDeleting';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import { NavigationContext } from '../../navigation/NavigationContext';
-import { StackScreenProps } from '@react-navigation/stack';
-import { StackParamList } from '../../types/Navigation';
+import type { StackScreenProps } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 const PlanSingleScreen = ({
   route,

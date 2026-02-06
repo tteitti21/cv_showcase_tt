@@ -1,8 +1,9 @@
-import React, { SetStateAction } from 'react';
+import React from 'react';
+import type { SetStateAction } from 'react';
 import { StyleSheet, Text, View, ScrollView } from 'react-native';
 import moment from 'moment';
 import { Colors, CommonStyles, DATE_FORMAT_VISUAL } from '../../constants';
-import { Practice, PracticeTopic } from '../../types/Plan';
+import type { Practice, PracticeTopic } from '../../types/Plan';
 import CheckBox from '../common/Checkbox';
 import practiceStore from '../../stores/practiceStore';
 

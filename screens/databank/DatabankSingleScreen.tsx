@@ -1,5 +1,5 @@
 /* Screen to display information and link of one category from the databank */
-import React, { useEffect } from 'react';
+import React, { useEffect, type JSX } from 'react';
 import { useNavigation } from '@react-navigation/native';
 import { StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -8,9 +8,9 @@ import databankStyles from '../../components/databank/DatabankStyles';
 import ProgressBarButton from '../../components/Questionnaire/ProgressBarButton';
 import Topic from '../../components/databank/Topic';
 import DatabankCardStore from '../../stores/DatabankCardStore';
-import { DatabankCard } from '../../types/DataBank';
-import { StackScreenProps } from '@react-navigation/stack';
-import { StackParamList } from '../../types/Navigation';
+import type { DatabankCard } from '../../types/DataBank';
+import type { StackScreenProps } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 const DatabankSingleScreen = ({
   route: {

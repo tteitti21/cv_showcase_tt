@@ -9,10 +9,10 @@ import Hypher from 'hypher';
 import finnish from 'hyphenation.fi';
 import Checkbox from '../../components/common/Checkbox';
 import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithIndicator';
-import { StackScreenProps } from '@react-navigation/stack';
-import { StackParamList } from '../../types/Navigation';
+import type { StackScreenProps } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 import { NavigationContext } from '../../navigation/NavigationContext';
-import { NavigationContextType } from '../../types/Navigation.js';
+import type { NavigationContextType } from '../../types/Navigation.js';
 
 export const AppInfo = ({
   route,

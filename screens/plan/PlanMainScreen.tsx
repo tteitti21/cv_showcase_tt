@@ -20,14 +20,15 @@ import {
   ButtonWithIcon,
 } from '../../components/common';
 import PlanStore from '../../stores/planStore';
-import { Plan } from '../../types/Plan';
+import type { Plan } from '../../types/Plan';
 import {
   Colors,
   CommonStyles,
   ScalingMultipliers as SM,
 } from '../../constants';
 import ShadedButton from '../../components/common/ShadedButton';
-import NotificationStore, { Permissions } from '../../stores/NotificationStore';
+import NotificationStore from '../../stores/NotificationStore';
+import type { Permissions } from '../../stores/NotificationStore';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import Toast from 'react-native-root-toast';
 import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithIndicator';

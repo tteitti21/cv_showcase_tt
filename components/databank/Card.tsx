@@ -1,7 +1,8 @@
-import { View, Text, ImageBackground, ViewStyle } from 'react-native';
+import { View, Text, ImageBackground } from 'react-native';
+import type { ViewStyle } from 'react-native';
 import databankStyles from './DatabankStyles';
 import { CommonStyles } from '../../constants';
-import { DatabankCard } from '../../types/DataBank';
+import type { DatabankCard } from '../../types/DataBank';
 import React from 'react';
 import Hypher from 'hypher';
 import finnish from 'hyphenation.fi';

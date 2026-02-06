@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
-import { ScrollView, Dimensions, ViewStyle } from 'react-native';
-import { DatabankCard } from '../../types/DataBank';
+import { ScrollView, Dimensions } from 'react-native';
+import type { ViewStyle } from 'react-native';
+import type { DatabankCard } from '../../types/DataBank';
 import Card from './Card';
 import databankStyles from './DatabankStyles';
 

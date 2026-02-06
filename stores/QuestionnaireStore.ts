@@ -1,6 +1,6 @@
 import { action, observable, makeObservable } from 'mobx';
 import UserStore from './UserStore';
-import {
+import type {
   Survey,
   QuestionWithAnswer,
   AnswersPostRequestBody,

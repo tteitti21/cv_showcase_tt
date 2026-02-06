@@ -2,12 +2,12 @@ import { observable, action, makeObservable, configure } from 'mobx';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import moment from 'moment';
 import { DATE_FORMAT_CODE } from '../constants';
-import {
-  Plan,
-  ShortWeekDay,
+import type { Plan } from '../types/Plan';
+import type {
   PracticeTopic,
   PracticeDay,
   Practice,
+  ShortWeekDay,
 } from '../types/Plan';
 
 /* Added configuration to get rid of a linting warning.
@@ -60,11 +60,11 @@ class PracticeStore {
       if (date == moment().format(DATE_FORMAT_CODE) && this.todaysPracticeDay) {
         emptyWeek[date] = this.todaysPracticeDay.practiceTopics;
       } else if (date < moment().format(DATE_FORMAT_CODE)) {
-      /* If the date is in the past, look for events in past practices. */
+        /* If the date is in the past, look for events in past practices. */
         emptyWeek[date] =
           this.pastPractices.find((p) => p.date == date)?.practiceTopics || [];
       } else {
-      /* else generate new event to display based on plans. */
+        /* else generate new event to display based on plans. */
         for (const plan of plans) {
           if (plan.practiceDays.includes(SHORT_DAYS[day])) {
             emptyWeek[date].push({

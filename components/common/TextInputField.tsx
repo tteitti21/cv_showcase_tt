@@ -1,11 +1,6 @@
 import React from 'react';
-import {
-  LayoutChangeEvent,
-  Text,
-  TextInput,
-  TextInputProps,
-  View,
-} from 'react-native';
+import type { LayoutChangeEvent, TextInputProps } from 'react-native';
+import { Text, TextInput, View } from 'react-native';
 import { FontAwesome5 } from '@expo/vector-icons';
 import { CommonStyles, Colors } from '../../constants';
 import { StyleSheet } from 'react-native';

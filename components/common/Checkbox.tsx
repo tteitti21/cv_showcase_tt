@@ -4,8 +4,8 @@ import {
   ImageBackground,
   View,
   TouchableOpacity,
-  ViewStyle,
 } from 'react-native';
+import type { ViewStyle } from 'react-native';
 import { CommonStyles } from '../../constants';
 
 interface props {

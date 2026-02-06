@@ -1,6 +1,7 @@
 import { observable, action, makeObservable } from 'mobx';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { DatabankCard, Databank } from '../types/DataBank';
+import type { DatabankCard } from '../types/DataBank';
+import type { Databank } from '../types/DataBank';
 import apiAgent from '../api/apiAgent';
 
 class DatabankCardStore {

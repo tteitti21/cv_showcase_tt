@@ -1,7 +1,7 @@
-import { SetStateAction } from 'react';
-import { quiz } from '../stores/quizStore';
-import { Plan } from './Plan';
-import { Question } from './Questionnaire';
+import type { SetStateAction } from 'react';
+import type { quiz } from '../stores/quizStore';
+import type { Plan } from './Plan';
+import type { Question } from './Questionnaire';
 
 export type StackParamList = {
   AppInfo: {

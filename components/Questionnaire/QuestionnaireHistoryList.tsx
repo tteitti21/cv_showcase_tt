@@ -2,7 +2,7 @@ import React, { useRef } from 'react';
 import { View, Text, StyleSheet, Alert } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
-import {
+import type {
   DetailedOldAnswer,
   OldAnswer,
   QuestionWithAnswer,

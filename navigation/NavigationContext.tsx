@@ -1,5 +1,6 @@
-import React, { SetStateAction, ReactNode } from 'react';
-import { NavigationContextType } from '../types/Navigation.js';
+import React from 'react';
+import type { ReactNode } from 'react';
+import type { NavigationContextType } from '../types/Navigation.js';
 
 /* Context handling custom navigation states
 When setting back function, note that giving setState a function executes the function and uses

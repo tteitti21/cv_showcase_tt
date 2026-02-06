@@ -1,17 +1,15 @@
 // Suunnitelman laadinta
 
 import React, { useEffect, useRef } from 'react';
-import { AppState, StyleSheet, Text, View, ViewStyle } from 'react-native';
+import { AppState, StyleSheet, Text, View } from 'react-native';
+import type { ViewStyle } from 'react-native';
 import { CommonStyles, Colors } from '../../constants';
-import { Plan } from '../../types/Plan';
+import type { Plan } from '../../types/Plan';
 import QuestionnairePlanTab from './QuestionnairePlanTab';
-import {
-  deleteAction,
-  editAction,
-  editActionString,
-} from '../../types/Questionnaire';
+import type { editAction } from '../../types/Questionnaire';
+import type { deleteAction, editActionString } from '../../types/Questionnaire';
 import QuestionnairePlanTrackingButtons from './QuestionnairePlanTrackingButtons';
-import NotificationStore, { Permissions } from '../../stores/NotificationStore';
+import NotificationStore, { type Permissions } from '../../stores/NotificationStore';
 import ButtonWithIcon from '../common/ButtonWithIcon';
 import { FontAwesome } from '@expo/vector-icons';
 import { TouchableOpacity } from 'react-native-gesture-handler';

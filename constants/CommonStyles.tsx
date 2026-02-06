@@ -1,4 +1,5 @@
-import { Dimensions, ViewStyle, TextStyle } from 'react-native';
+import { Dimensions } from 'react-native';
+import type { ViewStyle, TextStyle } from 'react-native';
 
 import Colors from './Colors';
 

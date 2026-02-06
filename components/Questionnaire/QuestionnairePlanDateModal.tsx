@@ -4,7 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { StyleSheet, View, Text, TouchableOpacity } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
 import { BaseModal, ButtonWithIcon } from '../common';
-import { ShortWeekDay } from '../../types/Plan';
+import type { ShortWeekDay } from '../../types/Plan';
 import CheckBox from '../common/Checkbox';
 
 interface props {

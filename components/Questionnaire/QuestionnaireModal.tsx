@@ -16,7 +16,7 @@ import PlanStore from '../../stores/planStore';
 import { Colors, CommonStyles } from '../../constants';
 import Hypher from 'hypher';
 import finnish from 'hyphenation.fi';
-import NotificationStore, { Permissions } from '../../stores/NotificationStore';
+import NotificationStore, { type Permissions } from '../../stores/NotificationStore';
 import { runInAction } from 'mobx';
 
 const hypher = new Hypher(finnish);

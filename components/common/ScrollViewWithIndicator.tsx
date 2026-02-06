@@ -1,7 +1,8 @@
 import { ScrollView } from 'react-native-gesture-handler';
 import ScrollIndicator, { runIndicator } from './ScrollIndicator';
-import React from 'react';
-import { Animated, StyleProp, ViewStyle } from 'react-native';
+import React, { type JSX } from 'react';
+import { Animated } from 'react-native';
+import { type StyleProp, type ViewStyle } from 'react-native';
 
 interface props {
   children: JSX.Element | JSX.Element[];

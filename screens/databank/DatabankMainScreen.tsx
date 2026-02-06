@@ -1,5 +1,5 @@
 /* Main menu for databank, displays a button for each category */
-import React, { useEffect } from 'react';
+import React, { useEffect, type JSX } from 'react';
 import { useNavigation } from '@react-navigation/native';
 import { View, Text, StyleSheet } from 'react-native';
 import {

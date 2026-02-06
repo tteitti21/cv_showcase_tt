@@ -13,7 +13,7 @@ import {
   ScalingMultipliers as SM,
 } from '../../constants';
 import QuestionnaireHistoryGraph from './QuestionnaireHistoryGraph';
-import { QuestionWithAnswer } from '../../types/Questionnaire';
+import type { QuestionWithAnswer } from '../../types/Questionnaire';
 
 interface DataPiece {
   x: number;

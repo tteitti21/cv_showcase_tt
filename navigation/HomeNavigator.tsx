@@ -21,7 +21,7 @@ import SingleQuestionScreen from '../screens/questionnaire/SingleQuestion';
 import PlanTopicScreen from '../screens/plan/PlanTopicScreen';
 import { AppInfo } from '../screens/home/AppInfo';
 import { CommonStyles } from '../constants';
-import { StackParamList } from '../types/Navigation';
+import type { StackParamList } from '../types/Navigation';
 import { Platform } from 'react-native';
 
 const HomeStack = createStackNavigator<StackParamList>();

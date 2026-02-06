@@ -1,6 +1,7 @@
 /* eslint-disable import/extensions */
 /* eslint-disable import/no-unresolved */
-import React, { FC } from 'react';
+import React from 'react';
+import type { FC } from 'react';
 import { View, StyleSheet } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
 import ProgressBarButton from './ProgressBarButton';

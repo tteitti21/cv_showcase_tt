@@ -1,4 +1,5 @@
 import React, { useRef, useState } from 'react';
+import type { LayoutChangeEvent, GestureResponderEvent } from 'react-native';
 import {
   StyleSheet,
   Text,
@@ -6,8 +7,6 @@ import {
   ScrollView,
   Alert,
   Modal,
-  LayoutChangeEvent,
-  GestureResponderEvent,
   Platform,
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';

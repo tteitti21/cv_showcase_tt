@@ -1,4 +1,5 @@
 import React from 'react';
+import type { JSX } from 'react';
 import { Modal, View, Text, TouchableOpacity } from 'react-native';
 import { CommonStyles, Colors } from '../../constants';
 import { ScrollView } from 'react-native-gesture-handler';
