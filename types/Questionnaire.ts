@@ -1,5 +1,5 @@
-import { ShortWeekDay } from './Plan';
-import { TimeStamped } from './Util';
+import type { ShortWeekDay } from './Plan';
+import type { TimeStamped } from './Util';
 
 /* Survey recieved from server */
 export interface Survey {
@@ -121,4 +121,14 @@ export interface deleteAction {
 
 export interface deleteActionWithValue extends deleteAction {
   value: string;
+}
+
+export interface QuestionWithAnswer {
+  answer: number;
+  createdAt: string;
+  id: number;
+  question: string;
+  questionPresentation: string;
+  title: string;
+  updatedAt: string;
 }

@@ -1,6 +1,6 @@
 import { observable, action, makeObservable } from 'mobx';
 import AsyncStorage from '@react-native-async-storage/async-storage';
-import { AnswersPostRequestBody, SavedAnswer } from '../types/Questionnaire';
+import type { AnswersPostRequestBody, SavedAnswer } from '../types/Questionnaire';
 import apiAgent from '../api/apiAgent';
 import UserStore from './UserStore';
 

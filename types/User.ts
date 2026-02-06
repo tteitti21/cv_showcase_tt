@@ -1,4 +1,4 @@
-import { TimeStamped } from './Util';
+import type { TimeStamped } from './Util';
 
 export interface UserData extends TimeStamped {
   anonymousKey: string;

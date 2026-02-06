@@ -1,6 +1,6 @@
 // Modal for choosing the practice days from days of week
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, type JSX } from 'react';
 import { StyleSheet, View, Text, TouchableOpacity } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
 import { BaseModal, ButtonWithIcon } from '../common';

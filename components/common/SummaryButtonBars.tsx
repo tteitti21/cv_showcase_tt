@@ -1,19 +1,16 @@
 /* Bars in a summary screen */
 import React from 'react';
-import { View, Text, StyleSheet, TouchableOpacity } from 'react-native';
+import {
+  View,
+  Text,
+  StyleSheet,
+  TouchableOpacity,
+  type DimensionValue,
+} from 'react-native';
 import { Shadow } from 'react-native-shadow-2';
 import { CommonStyles, Colors } from '../../constants';
 import { ScalingMultipliers as SM } from '../../constants';
-
-interface QuestionWithAnswer {
-  answer: number;
-  createdAt: string;
-  id: number;
-  question: string;
-  questionPresentation: string;
-  title: string;
-  updatedAt: string;
-}
+import type { QuestionWithAnswer } from '../../types/Questionnaire';
 
 interface props {
   label: string;
@@ -41,8 +38,10 @@ export default function SummaryButtonBars({
 }: props) {
   /* Used by the bars in graph to change screen and pass correct data to it */
   const viewDetails = () => {
-    const key = topic[0].title;
-    props.openScreen([key, topic], key);
+    const key = topic[0]?.title;
+    if (key) {
+      props.openScreen([key, topic], key);
+    }
   };
 
   return (
@@ -64,7 +63,7 @@ export default function SummaryButtonBars({
           <View
             style={{
               ...styles.innerBar,
-              width: `${data.y.toString()}%`,
+              width: `${data.y.toString()}%` as DimensionValue,
               backgroundColor: Colors.purpeSummaryBars,
             }}
           >
