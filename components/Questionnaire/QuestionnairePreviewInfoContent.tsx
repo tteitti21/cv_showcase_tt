@@ -1,7 +1,6 @@
 import React from 'react';
 import { StyleSheet, Text, View } from 'react-native';
 import { Colors, CommonStyles } from '../../constants';
-import QuestionnaireSingleGraphs from './QuestionnaireSingleGraphs';
 import type { QuestionWithAnswer } from '../../types/Questionnaire';
 import QuestionnaireHistoryList from './QuestionnaireHistoryList';
 import ProgressBarButton from './ProgressBarButton';
@@ -47,9 +46,14 @@ const QuestionnairePreviewInfoContent = (props: props) => {
                           {`Viimeisimmät`}
                         </Text>
                       ) : null}
+                      {/* 
                       <QuestionnaireSingleGraphs
                         infoCategoryData={props.infoCategoryData}
                       />
+                      */}
+                      <Text style={[style.previousTitle, style.noGraphs]}>
+                        {'Graafeja ei ole vielä saatavilla'}
+                      </Text>
                     </>
                   )}
                 {props.contentType === 'TotalHistory' && (
@@ -140,6 +144,15 @@ const style = StyleSheet.create({
     fontSize: 20 * CommonStyles.commonFontRatio,
     color: Colors.planText,
     textAlign: 'center',
+  },
+  noGraphs: {
+    color: Colors.red,
+    marginBottom: '20%',
+    marginTop: '20%',
+    borderColor: 'gray',
+    borderWidth: 1,
+    height: 140 * CommonStyles.scalableFontRatio,
+    textAlignVertical: 'center',
   },
 });
 
