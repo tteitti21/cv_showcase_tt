@@ -99,6 +99,7 @@ const QuestionnairePreviewContent = (props: props) => {
               <QuestionnaireSummaryGraph
                 infoCategoryData={Object.entries(props.questionnaireAnwsers)}
                 openScreen={props.infoDataScreenOpenFunct}
+                history={props.history}
               />
             </View>
           </ScrollViewWithIndicator>

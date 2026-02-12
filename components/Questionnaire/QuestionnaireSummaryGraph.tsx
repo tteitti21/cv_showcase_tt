@@ -22,6 +22,7 @@ interface props {
     | Omit<QuestionWithAnswer, 'questionPresentation'>
   )[][];
   openScreen: (val: (string | QuestionWithAnswer[])[], name: string) => void;
+  history?: boolean;
 }
 
 const QuestionnaireSummaryGraph = (props: props) => {
@@ -77,7 +78,11 @@ const QuestionnaireSummaryGraph = (props: props) => {
                 label={labels[index] as string}
                 data={element}
                 props={props}
-                topic={(categoryArr[labels[index]?.slice(3) ?? ''] ?? []) as QuestionWithAnswer[]}
+                topic={
+                  (categoryArr[labels[index]?.slice(3) ?? ''] ??
+                    []) as QuestionWithAnswer[]
+                }
+                history={props.history}
               ></SummaryButtonBars>
             ))}
           </ScrollViewWithIndicator>

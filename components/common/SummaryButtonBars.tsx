@@ -11,6 +11,7 @@ import { Shadow } from 'react-native-shadow-2';
 import { CommonStyles, Colors } from '../../constants';
 import { ScalingMultipliers as SM } from '../../constants';
 import type { QuestionWithAnswer } from '../../types/Questionnaire';
+import Toast from 'react-native-root-toast';
 
 interface props {
   label: string;
@@ -25,6 +26,7 @@ interface props {
     ) => void;
   };
   topic: QuestionWithAnswer[];
+  history?: boolean;
 }
 
 /** Returns and draws a horizontal bar with a single topics summary data inside it based
@@ -35,13 +37,24 @@ export default function SummaryButtonBars({
   data,
   props,
   topic,
+  history = false,
 }: props) {
   /* Used by the bars in graph to change screen and pass correct data to it */
   const viewDetails = () => {
     const key = topic[0]?.title;
+    // Graphs are not implemented atm, so this feature is disabled.
     if (key) {
-      props.openScreen([key, topic], key);
+      props.openScreen(
+        [key as string | QuestionWithAnswer[], topic],
+        key as string
+      );
     }
+  };
+  /** Show a toast if there are no graphs to display */
+  const disabledToast = () => {
+    Toast.show('Graafeja ei ole vielä saatavilla', {
+      position: Toast.positions.CENTER,
+    });
   };
 
   return (
@@ -58,7 +71,10 @@ export default function SummaryButtonBars({
         borderBottomStartRadius: 9,
       }}
     >
-      <TouchableOpacity activeOpacity={0.7} onPress={viewDetails}>
+      <TouchableOpacity
+        activeOpacity={0.7}
+        onPress={history ? viewDetails : disabledToast}
+      >
         <View style={{ ...styles.outerBar }}>
           <View
             style={{
