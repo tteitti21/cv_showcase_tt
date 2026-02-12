@@ -21,6 +21,7 @@ export const NavigationContextProvider = ({
 }) => {
   const [back, setBack] = React.useState<(() => void) | null>(null);
   const [homeWarning, setHomeWarning] = React.useState<string | null>(null);
+  const [canGoBack, setCanGoBack] = React.useState<boolean>(false);
   const [atHome, setAtHome] = React.useState<boolean>(false);
   const [firstOpen, setFirstOpen] = React.useState<boolean>(false);
   return (
@@ -29,7 +30,9 @@ export const NavigationContextProvider = ({
         back,
         setBack,
         homeWarning,
+        canGoBack,
         setHomeWarning,
+        setCanGoBack,
         atHome,
         setAtHome,
         firstOpen,

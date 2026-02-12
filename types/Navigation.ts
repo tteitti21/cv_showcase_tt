@@ -48,9 +48,11 @@ export type NavigationContextType = {
   back: (() => void) | null;
   setBack: React.Dispatch<SetStateAction<(() => void) | null>>;
   homeWarning: string | null;
+  canGoBack: boolean;
   atHome: boolean;
   firstOpen: boolean;
   setHomeWarning: React.Dispatch<SetStateAction<string | null>>;
+  setCanGoBack: React.Dispatch<SetStateAction<boolean>>;
   setAtHome: React.Dispatch<SetStateAction<boolean>>;
   setFirstOpen: React.Dispatch<SetStateAction<boolean>>;
 } | null;
