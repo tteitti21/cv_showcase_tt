@@ -12,13 +12,16 @@ import ProgressBarButton from '../../components/Questionnaire/ProgressBarButton'
 import PlanDeleting from '../../components/plan/PlanDeleting';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import { NavigationContext } from '../../navigation/NavigationContext';
-import type { StackScreenProps } from '@react-navigation/stack';
+import type {
+  StackNavigationProp,
+  StackScreenProps,
+} from '@react-navigation/stack';
 import type { StackParamList } from '../../types/Navigation';
 
 const PlanSingleScreen = ({
   route,
 }: StackScreenProps<StackParamList, 'PlanSingleScreen'>) => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
   const plan = route.params.plan;
 
   /* local copy of edited plan, used to refresh screen

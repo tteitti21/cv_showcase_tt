@@ -11,9 +11,11 @@ import WeekCalendar from '../../components/calendar/WeekCalendar';
 import Agenda from '../../components/calendar/Agenda';
 import { LogoCommon, LoadingOrScreen } from '../../components/common';
 import { Colors, CommonStyles, DATE_FORMAT_CODE } from '../../constants';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 function CalendarWeekScreen() {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
   const [selectedWeek, setSelectedWeek] = useState(
     moment().utc().startOf('isoWeek')
   );

@@ -4,11 +4,13 @@ single quizzes based on the topic */
 import React from 'react';
 import { View, Text, StyleSheet } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
-import QuizStore from '../../stores/quizStore';
+import QuizStore, { type quiz } from '../../stores/quizStore';
 import { LogoCommon } from '../../components/common';
 import { Colors } from '../../constants';
 import { CommonStyles, ScalingMultipliers as SM } from '../../constants';
 import ShadedButtonSquare from '../../components/common/ShadedButtonSquare';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 interface Props {
   icon: any;
@@ -17,7 +19,7 @@ interface Props {
 }
 
 const QuizMainScreen = () => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   const quizzes = QuizStore.quizzes;
   const infoText =
@@ -45,7 +47,7 @@ const QuizMainScreen = () => {
     quizzes[index]?.questions.forEach(
       (question) => (question.userAnswer = null)
     );
-    const quiz = quizzes[index];
+    const quiz = quizzes[index] as quiz;
     navigation.navigate('QuizSingleScreen', { quiz });
   };
 

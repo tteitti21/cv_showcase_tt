@@ -27,6 +27,8 @@ import planStore from '../../stores/planStore';
 import { NavigationContext } from '../../navigation/NavigationContext';
 import type { increment } from '../../types/Util';
 import Toast from 'react-native-root-toast';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 /* content type determines the view shown to the user:
 SurveyInfo - first view, shows instructions on how to fill the survey.
@@ -60,7 +62,7 @@ const style = StyleSheet.create({
 });
 
 const QuestionnaireAnwserScreen: FC = () => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   /* type of content shown to user */
   const [contentType, setContentType] = useState<contentType>('SurveyInfo');

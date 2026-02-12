@@ -33,11 +33,13 @@ import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import Toast from 'react-native-root-toast';
 import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithIndicator';
 import { runInAction, toJS } from 'mobx';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 const PlanMainScreen = () => {
   const appState = useRef(AppState.currentState);
 
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   const [plans, setPlans] = React.useState<Plan[]>([]);
   const [timePickerVisible, setTimePickerVisible] =

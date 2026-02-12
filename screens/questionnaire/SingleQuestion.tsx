@@ -9,9 +9,14 @@ import QuestionnairePlanTrackingButtons from '../../components/Questionnaire/Que
 import planStore from '../../stores/planStore';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import PlanNewAnswerBottom from '../../components/plan/PlanNewAnswerBottom';
-import NotificationStore, { type Permissions } from '../../stores/NotificationStore';
+import NotificationStore, {
+  type Permissions,
+} from '../../stores/NotificationStore';
 import Toast from 'react-native-root-toast';
-import type { StackScreenProps } from '@react-navigation/stack';
+import type {
+  StackNavigationProp,
+  StackScreenProps,
+} from '@react-navigation/stack';
 import type { StackParamList } from '../../types/Navigation';
 
 const styles = StyleSheet.create({
@@ -49,7 +54,7 @@ const styles = StyleSheet.create({
 const SingleQuestionScreen = (
   props: StackScreenProps<StackParamList, 'SingleSurvey'>
 ) => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   const questionWithAnswer = {
     ...props.route.params.question,

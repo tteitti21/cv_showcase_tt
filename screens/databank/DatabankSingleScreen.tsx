@@ -9,7 +9,10 @@ import ProgressBarButton from '../../components/Questionnaire/ProgressBarButton'
 import Topic from '../../components/databank/Topic';
 import DatabankCardStore from '../../stores/DatabankCardStore';
 import type { DatabankCard } from '../../types/DataBank';
-import type { StackScreenProps } from '@react-navigation/stack';
+import type {
+  StackNavigationProp,
+  StackScreenProps,
+} from '@react-navigation/stack';
 import type { StackParamList } from '../../types/Navigation';
 
 const DatabankSingleScreen = ({
@@ -17,7 +20,7 @@ const DatabankSingleScreen = ({
     params: { category },
   },
 }: StackScreenProps<StackParamList, 'DatabankSingleScreen'>): JSX.Element => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   /* Header title, sub-title and logo */
   useEffect(() => {
@@ -71,7 +74,7 @@ const DatabankSingleScreen = ({
 
   /** Navigates back to menu */
   const ButtonComponent = () => {
-    const navigation = useNavigation();
+    const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
     return (
       <View style={[databankStyles.buttonContainer, { flex: 0.2 }]}>
