@@ -13,6 +13,8 @@ import PlanStore from '../../stores/planStore';
 //import apiAgent from '../../api/apiAgent';
 import { ScrollView } from 'react-native-gesture-handler';
 import { toJS } from 'mobx';
+import type { StackParamList } from '../../types/Navigation';
+import type { StackNavigationProp } from '@react-navigation/stack';
 
 function MainQuestionnaireScreen() {
   async function loadingFunction() {
@@ -28,7 +30,7 @@ function MainQuestionnaireScreen() {
     });
   }
 
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   // Adds an info button to header
   useLayoutEffect(() => {
@@ -113,7 +115,7 @@ function MainQuestionnaireScreen() {
                               .find((q) => q.questionId == plan.questionId)
                               ?.answers.slice(-1)[0]?.answer;
                           navigation.navigate('SingleSurvey', {
-                            previousAnswer: toJS(previousAnswerValue),
+                            previousAnswer: toJS(previousAnswerValue as number),
                             question: toJS(question),
                             plan: toJS(plan),
                           });

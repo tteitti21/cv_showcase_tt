@@ -9,7 +9,10 @@ import Hypher from 'hypher';
 import finnish from 'hyphenation.fi';
 import Checkbox from '../../components/common/Checkbox';
 import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithIndicator';
-import type { StackScreenProps } from '@react-navigation/stack';
+import type {
+  StackNavigationProp,
+  StackScreenProps,
+} from '@react-navigation/stack';
 import type { StackParamList } from '../../types/Navigation';
 import { NavigationContext } from '../../navigation/NavigationContext';
 import type { NavigationContextType } from '../../types/Navigation.js';
@@ -26,7 +29,7 @@ export const AppInfo = ({
   const hypher = new Hypher(finnish);
 
   /* Exit function, if not given (first time), navigate to key creation */
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
   const navContext: NavigationContextType = React.useContext(NavigationContext);
 
   /** During the first time app is opened, hides bottom tab temporarily and reactivates it afterwards */

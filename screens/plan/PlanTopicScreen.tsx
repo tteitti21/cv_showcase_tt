@@ -8,6 +8,8 @@ import planStore from '../../stores/planStore';
 import { useNavigation } from '@react-navigation/native';
 import Toast from 'react-native-root-toast';
 import { LoadingModal } from '../../components/common';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 const styles = StyleSheet.create({
   container: {
@@ -19,7 +21,7 @@ const PlanTopicScreen = () => {
   /* all topics showed in list, comes from survey questions */
   const [topics, setTopics] = React.useState<string[]>([]);
 
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   /* Load survey if not present, set topics from it (questionPresentation) 
   If errors happen, redirect back to last page */

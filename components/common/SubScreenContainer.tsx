@@ -6,6 +6,8 @@ import { FontAwesome5 } from '@expo/vector-icons';
 import { useNavigation } from '@react-navigation/native';
 
 import { CommonStyles } from '../../constants';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 interface props {
   title?: string;
@@ -23,7 +25,7 @@ export default function SubScreenContainer({
   children,
   style,
 }: props) {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   useLayoutEffect(() => {
     navigation.setOptions({

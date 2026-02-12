@@ -13,9 +13,11 @@ import apiAgent from '../../api/apiAgent';
 import UserStore from '../../stores/UserStore';
 import type { OrganizationData } from '../../types/User';
 import { ScrollViewWithIndicator } from '../../components/common/ScrollViewWithIndicator';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 const EnrollScreen = () => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   const [info, setInfo] = React.useState<boolean>(true);
   const infoText =

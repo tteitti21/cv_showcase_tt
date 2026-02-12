@@ -11,6 +11,8 @@ import { LoadingOrScreen, LogoCommon } from '../../components/common';
 import ShadedButtonSquare from '../../components/common/ShadedButtonSquare';
 import DatabankCardStore from '../../stores/DatabankCardStore';
 import Toast from 'react-native-root-toast';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 interface Props {
   icon: any;
@@ -31,7 +33,7 @@ const DatabankMainScreen = (): JSX.Element => {
     }
   }
 
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   /* Header logo */
   useEffect(() => {

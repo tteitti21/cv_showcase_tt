@@ -8,7 +8,6 @@ import {
   Image,
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
-import { observer } from 'mobx-react-lite';
 import * as ImagePicker from 'expo-image-picker';
 import ProgressBarButton from '../../components/Questionnaire/ProgressBarButton';
 import { Colors, CommonStyles } from '../../constants';
@@ -18,9 +17,11 @@ import AuthStore from '../../stores/AuthStore';
 import practiceStore from '../../stores/practiceStore';
 import planStore from '../../stores/planStore';
 import QuestionnaireStore from '../../stores/QuestionnaireStore';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 function ProfileScreen() {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   /* Header title and logo */
   useEffect(() => {
@@ -346,4 +347,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default observer(ProfileScreen);
+export default ProfileScreen;

@@ -10,11 +10,13 @@ import type { OldAnswers } from '../../types/Questionnaire';
 import QuestionnairePreviewInfoContent from '../../components/Questionnaire/QuestionnairePreviewInfoContent';
 import { NavigationContext } from '../../navigation/NavigationContext';
 import { useNavigation } from '@react-navigation/native';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 
 type contentType = 'Loading' | 'Summary' | 'SingleHistory' | 'TotalHistory';
 
 const QuestionnaireHistoryScreen: FC<any> = () => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
   const navContext = React.useContext(NavigationContext);
 
   /* stores all copies of questions in the active survey, a question

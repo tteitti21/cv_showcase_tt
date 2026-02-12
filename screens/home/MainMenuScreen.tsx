@@ -2,7 +2,6 @@
 import React, { useLayoutEffect } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
-import { observer } from 'mobx-react-lite';
 import { Colors, ScalingMultipliers as SM } from '../../constants';
 import { LogoCommon } from '../../components/common';
 import ShadedButtonSquare from '../../components/common/ShadedButtonSquare';
@@ -33,9 +32,6 @@ const MainMenuScreen = () => {
   useFocusEffect(
     React.useCallback(() => {
       navContext?.setAtHome(true);
-      navContext?.setBack(() => () => {
-        navigation.goBack();
-      });
       return () => {
         navContext?.setAtHome(false);
       };
@@ -219,4 +215,4 @@ const styles = StyleSheet.create({
   },
 });
 
-export default observer(MainMenuScreen);
+export default MainMenuScreen;
