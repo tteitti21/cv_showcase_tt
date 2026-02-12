@@ -554,6 +554,8 @@ const QuestionnaireAnwserScreen: FC = () => {
                   await planStore.createNotificationToFillEntireSurvey();
                   await planStore.createReminderNotifications();
                   await planStore.createTrackingNotifications();
+                  setPracticeNotificationModal(false);
+                  setContentType('SurveyInfo');
                   navigation.navigate('MainMenuScreen');
                 }
           }
