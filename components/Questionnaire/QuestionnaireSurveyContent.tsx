@@ -1,5 +1,5 @@
 import React from 'react';
-import { QuestionWithAnswer } from '../../types/Questionnaire';
+import type { QuestionWithAnswer } from '../../types/Questionnaire';
 import { LoadingModal } from '../common';
 import QuestionAnwserArea from './QuestionAnwserArea';
 
@@ -10,10 +10,16 @@ interface props {
 }
 
 const QuestionnaireSurveyContent = (props: props) => {
+  const currentQuestion = props.questionnaireAnswers[props.currentQuestionNumber];
+
+  if (!currentQuestion) {
+    return <LoadingModal visible={true} />;
+  }
+
   return (
     <>
       <QuestionAnwserArea
-        question={props.questionnaireAnswers[props.currentQuestionNumber]}
+        question={currentQuestion}
         previousAnswer={props.previousAnswer ? props.previousAnswer : 0}
       />
       <LoadingModal visible={false} />
