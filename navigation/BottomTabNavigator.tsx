@@ -1,8 +1,7 @@
 import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
 import { StackActions } from '@react-navigation/native';
-import { TouchableOpacity } from 'react-native-gesture-handler';
-import { View, Image, StyleSheet, Alert } from 'react-native';
+import { View, Image, StyleSheet, Alert, TouchableOpacity } from 'react-native';
 import HomeStackScreen from './HomeNavigator';
 import { Colors, CommonStyles } from '../constants';
 import type { BottomTabBarProps } from '@react-navigation/bottom-tabs';
@@ -54,7 +53,8 @@ export default function BottomTabs() {
     const homeRoute = state.routes.find((route) => route.name === 'Home');
     const homeState = homeRoute?.state as { index?: number; key?: string };
     const homeStackKey = homeState?.key ?? homeRoute?.key;
-    const homeCanGoBack = typeof homeState?.index === 'number' && homeState.index > 0;
+    const homeCanGoBack =
+      typeof homeState?.index === 'number' && homeState.index > 0;
     const canGoBack = Boolean(navContext?.back) || homeCanGoBack;
 
     /* Used to conditionally disable the bottom nav buttons
@@ -71,7 +71,10 @@ export default function BottomTabs() {
       ? navContext.back
       : () => {
           if (homeStackKey) {
-            navigation.dispatch({ ...StackActions.pop(1), target: homeStackKey });
+            navigation.dispatch({
+              ...StackActions.pop(1),
+              target: homeStackKey,
+            });
           }
         };
 
@@ -92,7 +95,6 @@ export default function BottomTabs() {
         }}
       >
         <TouchableOpacity
-          extraButtonProps={{ rippleColor: Colors.white, exclusive: true }}
           onPress={() => {
             if (!navContext?.homeWarning)
               navigation.reset({
@@ -133,7 +135,6 @@ export default function BottomTabs() {
           <Icon isnotMainmenu={atHome} iconName={'Home'} />
         </TouchableOpacity>
         <TouchableOpacity
-          extraButtonProps={{ rippleColor: Colors.white, exclusive: true }}
           onPress={() => {
             if (canGoBack) backFunction();
           }}

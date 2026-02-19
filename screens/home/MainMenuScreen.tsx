@@ -1,5 +1,5 @@
 import React, { useLayoutEffect } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, View, TouchableOpacity } from 'react-native';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
 import { Colors, ScalingMultipliers as SM } from '../../constants';
 import { LogoCommon } from '../../components/common';
@@ -7,7 +7,6 @@ import ShadedButtonSquare from '../../components/common/ShadedButtonSquare';
 import { NavigationContext } from '../../navigation/NavigationContext';
 import AuthStore from '../../stores/AuthStore';
 import NotificationStore from '../../stores/NotificationStore';
-import { TouchableOpacity } from 'react-native-gesture-handler';
 import type { StackParamList } from '../../types/Navigation';
 import type { StackNavigationProp } from '@react-navigation/stack';
 
@@ -36,7 +35,6 @@ const MainMenuScreen = () => {
     navigation.setOptions({
       headerRight: () => (
         <TouchableOpacity
-          extraButtonProps={{ rippleColor: Colors.white, exclusive: true }}
           onPress={() =>
             navigation.navigate('AppInfo', { exit: true, firstShow: false })
           }

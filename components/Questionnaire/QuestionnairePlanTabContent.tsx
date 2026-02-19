@@ -3,8 +3,7 @@ by pressing a subplan line inside the box, it's possible to edit the text or del
 
 import React, { useState } from 'react';
 import { FontAwesome5 } from '@expo/vector-icons';
-import { Text, StyleSheet, View, Alert } from 'react-native';
-import { TouchableOpacity } from 'react-native-gesture-handler';
+import { Text, StyleSheet, View, Alert, TouchableOpacity } from 'react-native';
 import QuestionnaireAddPlanModal from './QuestionnaireAddPlanModal';
 import QuestionnairePlanDateModal from './QuestionnairePlanDateModal';
 import QuestionnaireEditPlanModal from './QuestionnaireEditPlanModal';
