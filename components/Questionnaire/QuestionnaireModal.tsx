@@ -95,7 +95,10 @@ const PracticeNotificationInfoModal = (props: props) => {
   /* set new time and close time picker */
   const setNewTime = (newTime: string) => {
     if (Platform.OS != 'ios') setTimePickerVisible(false);
-    setTimes[timeIndex](newTime);
+    const setTimeFunction = setTimes[timeIndex];
+    if (setTimeFunction) {
+      setTimeFunction(newTime);
+    }
   };
 
   /* update new times to planstore and phone memory,
