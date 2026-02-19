@@ -1,7 +1,13 @@
 // Suunnitelman laadinta
 
 import React, { useEffect, useRef } from 'react';
-import { AppState, StyleSheet, Text, View } from 'react-native';
+import {
+  AppState,
+  StyleSheet,
+  Text,
+  View,
+  TouchableOpacity,
+} from 'react-native';
 import type { ViewStyle } from 'react-native';
 import { CommonStyles, Colors } from '../../constants';
 import type { Plan } from '../../types/Plan';
@@ -14,7 +20,6 @@ import NotificationStore, {
 } from '../../stores/NotificationStore';
 import ButtonWithIcon from '../common/ButtonWithIcon';
 import { FontAwesome } from '@expo/vector-icons';
-import { TouchableOpacity } from 'react-native-gesture-handler';
 import BaseModal from '../common/BaseModal';
 import Hypher from 'hypher';
 import finnish from 'hyphenation.fi';
@@ -130,7 +135,7 @@ const QuestionnairePlanContent = (props: props) => {
   const deletePlanHandler = (val: deleteAction, planIndex: number) => {
     const updatedPlan = props.fullPlan;
     if (!updatedPlan[planIndex]) return;
-    
+
     if (val.title == 'practiceDays') {
       updatedPlan[planIndex][val.title] = updatedPlan[planIndex][
         val.title
@@ -207,10 +212,6 @@ const QuestionnairePlanContent = (props: props) => {
               }}
             >
               <TouchableOpacity
-                extraButtonProps={{
-                  rippleColor: Colors.white,
-                  exclusive: true,
-                }}
                 style={style.subTitleContainer}
                 onPress={() => setInfo(!info)}
               >

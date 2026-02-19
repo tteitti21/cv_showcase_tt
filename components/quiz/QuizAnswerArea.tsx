@@ -1,7 +1,12 @@
 import React, { useState } from 'react';
 import type { FC } from 'react';
-import { View, Text, ScrollView, StyleSheet } from 'react-native';
-import { TouchableOpacity } from 'react-native-gesture-handler';
+import {
+  View,
+  Text,
+  ScrollView,
+  StyleSheet,
+  TouchableOpacity,
+} from 'react-native';
 import type { question } from '../../stores/quizStore';
 import { Colors, CommonStyles } from '../../constants';
 import CheckBox from '../common/Checkbox';
@@ -28,11 +33,10 @@ const QuizAnswerArea: FC<questionValues> = (props) => {
       {props.question.answers.map((answer) => (
         <TouchableOpacity
           activeOpacity={0.8}
-          extraButtonProps={{ rippleColor: Colors.white, exclusive: false }}
           onPress={() => {
             checkBoxFunction(answer);
-            (props.question.userAnswer = answer.answerId),
-              setSelectedAnswerId(answer.answerId);
+            ((props.question.userAnswer = answer.answerId),
+              setSelectedAnswerId(answer.answerId));
           }}
           key={String(answer.answerId)}
           style={styles.questionsContainer}

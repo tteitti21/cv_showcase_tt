@@ -1,11 +1,10 @@
 import React, { useState } from 'react';
 import type { FC } from 'react';
-import { View, StyleSheet, Text } from 'react-native';
+import { View, StyleSheet, Text, TouchableOpacity } from 'react-native';
 import { Slider } from '@miblanchard/react-native-slider';
 import { FontAwesome5 } from '@expo/vector-icons';
 import { useTheme } from '@react-navigation/native';
 import type { Theme } from '@react-navigation/native';
-import { TouchableOpacity } from 'react-native-gesture-handler';
 import { Colors, CommonStyles } from '../../constants';
 import type { QuestionWithAnswer } from '../../types/Questionnaire';
 

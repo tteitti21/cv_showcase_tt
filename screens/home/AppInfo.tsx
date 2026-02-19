@@ -21,9 +21,21 @@ export const AppInfo = ({
   route,
 }: StackScreenProps<StackParamList, 'AppInfo'>) => {
   const text =
-    'Sovellus auttaa sinua seuraamaan hoitosi kulkua ja osallistumaan sen suunnitteluun. ' +
-    'Mittarit antavat tietoa hoidon edistymisestä. Mittausten pohjalta suunnittelette yhdessä ' +
-    'ammattilaisen kanssa sinulle sopivat harjoitukset, jotka auttavat saavuttamaan hoidolle asetetut tavoitteet.';
+    'OmaToimari on mobiilisovellus, joka tukee sinua oman kuntoutumisesi aikana. ' +
+    'Voit sen avulla seurata omaa edistymistäsi helpolla ja havainnollisella tavalla.' +
+    '\n\n' +
+    'Kun olet luonut itsellesi profiilin, voit aloittaa ensimmäisen kartoituksen teon. ' +
+    'Kartoituksen tehtyäsi voit tarkastella vastauksiasi myös eri osa-alueittain, ' +
+    'mikä helpottaa omien, tärkeimpien kehityskohteiden tunnistamista.' +
+    '\n\n' +
+    'Kartoituksen jälkeen voit kirjata suunnitelmaasi itsellesi mielekkäitä harjoitteita. ' +
+    'OmaToimari tsemppaa ja muistuttaa sitten harjoitteiden toteuttamisesta.' +
+    '\n\n' +
+    'On tärkeää, että teet kartoituksen uudestaan tietyin väliajoin. ' +
+    'Voit milloin tahansa tarkastella ja muuttaa harjoitussuunnitelmaasi ' +
+    'tai tarkastella viimeksi antamiasi vastauksia.' +
+    '\n\n' +
+    'Hyvää kuntoutusta, toivottaa OmaToimari!';
 
   const { exit, firstShow } = route.params;
   const hypher = new Hypher(finnish);
