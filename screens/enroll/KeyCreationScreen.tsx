@@ -10,6 +10,8 @@ import {
   Platform,
 } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
+import type { StackNavigationProp } from '@react-navigation/stack';
+import type { StackParamList } from '../../types/Navigation';
 import { TextInputField } from '../../components/common';
 import { Colors, CommonStyles } from '../../constants';
 import Hypher from 'hypher';
@@ -32,7 +34,7 @@ interface daysInAMonth {
 type layoutEvent = { layout: object; target: number };
 
 const KeyCreationScreen = () => {
-  const navigation = useNavigation();
+  const navigation = useNavigation<StackNavigationProp<StackParamList>>();
 
   const [sentence, setSentence] = useState<null | string>(null);
   const [day, setDay] = useState<string | undefined>(
