@@ -2,7 +2,7 @@ import { observable, action, makeObservable } from 'mobx';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 import type { DatabankCard } from '../types/DataBank';
 import type { Databank } from '../types/DataBank';
-import apiAgent from '../api/apiAgent';
+import mockData from './databankdata.json';
 
 class DatabankCardStore {
   constructor() {
@@ -49,7 +49,8 @@ class DatabankCardStore {
     }
     let data: DatabankCard[] = [];
     try {
-      const result = await apiAgent.DatabankCards.getDatabankCards();
+      const result: DatabankCard[] = mockData as unknown as DatabankCard[];
+      //const result = await apiAgent.DatabankCards.getDatabankCards();
       if (!result) throw new Error();
       data = result;
     } catch (error) {

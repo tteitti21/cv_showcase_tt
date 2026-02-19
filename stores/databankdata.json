@@ -1,0 +1,299 @@
+[
+  {
+    "id": 1,
+    "number": 1,
+    "text": "Arjenhallinta on osa elämänhallintaa. Monet elämänhallintaan liittyvät aihealueet täydentävät toisiaan ja muodostavat kokonaisuuden. Kaikkea on mahdotonta työstää samanaikaisesti, joten kannustavampaa on lähteä liikkeelle ajatuksesta, että pienikin muutos oman hyvinvoinnin eteen on tärkeä.",
+    "title": "Mitä se on?",
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 2,
+    "number": 2,
+    "text": "Sujuva arki rakentuu rutiineista, tutuista hyvinvointia tukevista elementeistä, kuten säännöllisestä ruokailusta ja monipuolisesta ravitsemuksesta, arkisten asioiden hoitamisesta, riittävästä levosta ja liikkumisesta sekä hyvinvointia tukevista sosiaalisista suhteista.",
+    "title": null,
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 3,
+    "number": 3,
+    "text": "Arjen tutut, toistuvat elementit tuovat elämään turvallisuuden ja hallittavuuden tunnetta. Varsinkin silloin, jos elämässä on haasteellisia aikoja, on tärkeää keskittyä rutiineihin. Ne tukevat jaksamista ja selviytymistä. Kokemukset oman arjen hallinnasta lisäävät tunnetta elämän mielekkyydestä, vahvistavat itsetuntoa sekä saavat luottamaan tulevaan.",
+    "title": null,
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 4,
+    "number": 4,
+    "text": "Arjen taitoja voi harjoitella ja oppia ja pienetkin muutokset ovat tärkeitä. Mikä tahansa toimeliaisuus lisää elämääsi hallinnan tunnetta ja edistää hyvinvointiasi. Tekemisten ja toimintojen ei tarvitse olla mitään suurta, arjen perusasiat kuten ruoanlaitto, liikunta, siivoaminen ja itsestä huolehtiminen ovat kaikki tärkeitä toimintoja.",
+    "title": null,
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 5,
+    "number": 5,
+    "text": "Säännöllisellä liikunnalla voi ylläpitää sekä fyysistä kuntoa että mielen hyvinvointia. Tärkeää liikunnassa on säännöllisyys ja liikunnaksi lasketaan myös hyötyliikunta. Esimerkiksi reipas kävely on jo liikuntaa. Säännöllinen liikkuminen helpottaa myös unen saantia.",
+    "title": null,
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 6,
+    "number": 6,
+    "text": "Säännöllinen ruokailurytmi rytmittää päivää ja lisää rutiineja. Muistathan nauttia terveellisen aamupalan, lounaan, päivällisen ja iltapalan. Ne antavat tarvittavaa energiaa päivän toiminnoista suoriutumiseen. Kun syöt säännöllisesti, pidät verensokeritasapainosi, vireystilasi ja jaksamisesi tasaisena koko päivän.",
+    "title": null,
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 7,
+    "number": 7,
+    "text": "Pidä huolta sosiaalisista suhteistasi. Toisen ihmisen läsnäolo tai kontakti on tärkeitä. Asioista puhuminen, yhdessä tekeminen tai ihan vain läsnäolo vähentävät stressiä. On myös tärkeää löytää uusia ystäviä, vaikkapa opiskelun tai työn kautta.",
+    "title": null,
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 8,
+    "number": 8,
+    "text": "Terve aikuinen tarvitsee vuorokaudessa keskimäärin unta seitsemästä kahdeksaan tuntia. Hyvälaatuinen uni on ihmiselle tärkeää, koska uni on yhteydessä ihmisen psyykkisiin ja fyysisiin voimavaroihin. Koita pitää päivärytmistäsi kiinni.",
+    "title": null,
+    "topic": "CONTROL_OF_EVERYDAY_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 9,
+    "number": 1,
+    "text": "Taloudellinen tilanne ei aina suoraan vaikuta yksilön hyvinvointiin, mutta talouden epätasapaino aiheuttaa monelle murheita, joilla on vaikutusta etenkin henkiseen hyvinvointiin ja jaksamiseen. On tärkeää tietää, mihin ja kuinka paljon rahaa kuluu kuukausittain.",
+    "title": "Mitä se on?",
+    "topic": "FINANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 10,
+    "number": 2,
+    "text": "Menojen tarkasteluun ja vähentämiseen kannattaa tarttua heti, kun huoli rahan riittämisestä on herännyt. Vaikka tilanne tuntuisi vaikealta, lykkääminen ja siirtäminen eivät helpota tilannetta.",
+    "title": null,
+    "topic": "FINANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 11,
+    "number": 3,
+    "text": "Monet säästökeinot ovat yleisesti tiedettyjä ja voivat tuntua itsestään selviltä. Säästövinkkejä kannattaa kuitenkin käydä läpi, sillä kaikkea ei ehkä ole huomannut itse.",
+    "title": null,
+    "topic": "FINANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 12,
+    "number": 4,
+    "text": "Jos kulutuksen vähentäminen tuntuu vaikealta, voi olla hyvä pohtia omia arvoja. Voiko vähemmälläkin elää arvokasta elämää? Minkälaiset ilmaiset tai edulliset asiat ovat tärkeitä elämässä?",
+    "title": null,
+    "topic": "FINANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 13,
+    "number": 5,
+    "text": "Jos päättää vahvistaa ihmissuhteitaan, niiden painoarvo elämässä kasvaa. Onnea voi saada myös esimerkiksi luonnosta ja kirjaston kirjoista.",
+    "title": null,
+    "topic": "FINANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 14,
+    "number": 1,
+    "text": "Fyysisellä hyvinvoinnilla tarkoitetaan yksilön omaa kokemusta terveydestään ja jaksamisestaan. Vaikuttavia tekijöitä on useita, mutta eniten terveyteen vaikuttavat yksilön omat elintavat. Jokainen voi valinnoillaan merkittävästi vaikuttaa omaan hyvinvointiinsa.",
+    "title": "Mitä se on?",
+    "topic": "HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 15,
+    "number": 2,
+    "text": "Voit huolehtia fyysisestä hyvinvoinnistasi monin eri tavoin osana arkeasi. Kulmakivinä voidaan pitää terveellistä ja ravitsevaa ruokavaliota, monipuolista ja itselle sopivaa liikuntaa sekä lepoa, eli riittävää palautumista.",
+    "title": null,
+    "topic": "HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 16,
+    "number": 3,
+    "text": "Hyvä ruokavalio sisältää paljon kasviksia ja hedelmiä, täysjyväviljaa ja marjoja. Pyri korvaamaan lihaa monipuolisesti erilaisilla kasviproteiinin lähteillä ja kalalla. Kovien rasvojen sijaan tulisi käyttää pehmeitä rasvoja eli kasviöljyjä ja -levitteitä.",
+    "title": null,
+    "topic": "HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 17,
+    "number": 4,
+    "text": "Liikunta olisi hyvä ottaa osaksi tavallista arkea, mm. arjen asioita hoitaessasi liiku kävellen, pyöräillen ja nouse esimerkiksi rappuset kävellen hissin sijaan.",
+    "title": null,
+    "topic": "HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 18,
+    "number": 5,
+    "text": "Arkiliikunnan lisäksi tulisi aikuisen harjoittaa rasittavaa (syke nousee reilusti) liikuntaa 1 tunti viikossa, tai reipasta liikuntaa (syke nousee normaalista) vähintään 2-3 tuntia viikossa. Myös lihaskuntoa ja koordinaatiota tulisi sisällyttää harjoitteluun.",
+    "title": null,
+    "topic": "HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 19,
+    "number": 6,
+    "text": "Hyvinvointimme edellyttää lepoa ja palautumista, ja uni on sen tärkeä elementti. Hyvä uni lisää mielen hyvinvointia: kun nukut riittävästi, tunnet olosi levänneeksi ja virkeäksi päivän aikana.",
+    "title": null,
+    "topic": "HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 20,
+    "number": 1,
+    "text": "Psyykkisellä tai mielenterveyden hyvinvoinnilla tarkoitetaan kokemusta omasta hyvinvoinnista ja mielen tasapainosta. Hyvä mielenterveys on kokonaisvaltaisen hyvinvoinnin keskeinen menestystekijä. Se on paljon enemmän kuin vain mielenterveydellisen sairauden puuttumista.",
+    "title": "Mitä se on?",
+    "topic": "MENTAL_HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 21,
+    "number": 2,
+    "text": "LOREM IPSUM",
+    "title": null,
+    "topic": "MENTAL_HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 22,
+    "number": 3,
+    "text": "Hyvä mielenterveys merkitsee myös kykyä etsiä selviytymiskeinoja vaikeuksiin sekä ahdistuksen hallintaan. Se antaa eväitä kohdata elämän muutoksia. Se on meidän keskeinen voimavaramme, jota jokaisen on mahdollista lujittaa ja vahvistaa, koko elämän ajan.",
+    "title": null,
+    "topic": "MENTAL_HEALTH",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 23,
+    "number": 1,
+    "text": "Toimintakyvyllä tarkoitetaan ihmisen kykyä selvitä itselleen merkityksellisistä ja välttämättömistä jokapäiväisen elämän toiminnoista niin työssä kuin vapaa-ajan harrastuksissa, sekä kykyä huolehtia itsestä ja toisista.",
+    "title": "Mitä se on?",
+    "topic": "PERFORMANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 24,
+    "number": 2,
+    "text": "Ihmisen toimintakyky kattaa hänen selviytymisensä arkisista askareista samoin kuin elämän suurista haasteista. Se on myös selviytymistä omalle elämälle asetetuista tavoitteista ja toiveista.",
+    "title": null,
+    "topic": "PERFORMANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 25,
+    "number": 3,
+    "text": "Joskus ihmisen toimintakyky on parempi, mitä sen osatekijöitä tarkastellen voisi olettaa. Toisinaan taas se on jopa huomattavasti oletettua heikompi. Olennaista on myös se, miten tärkeäksi hän kokee suoriutumisen motivaationsa.",
+    "title": null,
+    "topic": "PERFORMANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 26,
+    "number": 4,
+    "text": "Monesti toimintakyvyn alenemisen taustalla on jaksamattomuus tai motivoitumattomuus eikä fyysisen suorituskyvyn aleneminen. Ihminen voi kompensoida toimintakyvyn alenemista kehittämällä uusia tapoja suoriutua jostain tehtävästä.",
+    "title": null,
+    "topic": "PERFORMANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 27,
+    "number": 5,
+    "text": "Tilanteen parannus edellyttää muutosta omassa toiminnassa. Se vaatii luopumista totutusta sekä kekseliäisyyttä ja asioiden jäsentämistä ja hahmottamista uudella tavalla.",
+    "title": null,
+    "topic": "PERFORMANCE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 28,
+    "number": 1,
+    "text": "Sosiaaliset suhteet ovat keskeinen osa ihmisen hyvinvointia ja mielenterveyttä. Ihmisellä on luontainen tarve liittyä muihin ja tuntea kuuluvansa joukkoon. Toisille sosiaalisuus tarkoittaa laajaa kaveriverkostoa, toisille riittää yksi tai kaksi läheisempää ystävää. Tunne siitä, että on osa jotain ryhmää, toimii voimavarana vaikeina aikoina.",
+    "title": "Mitä se on?",
+    "topic": "SOCIAL_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 29,
+    "number": 2,
+    "text": "Sosiaalisten suhteiden luominen ja ylläpitäminen edellyttävät sosiaalisia taitoja. Nämä taidot alkavat rakentua jo lapsuudessa ja lopputulos riippuu temperamentista, kasvuympäristöstä sekä sosiaalisissa suhteissa saaduista kokemuksista.",
+    "title": null,
+    "topic": "SOCIAL_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 30,
+    "number": 3,
+    "text": "Sosiaalisten taitojen kehittäminen edellyttää uusien taitojen omaksumista ja ehkä myös vanhojen taitojen poisoppimista. Kannattaa myös joskus tarkastella omaa käytöstä ja sen vaikutusta suhteessa muihin.",
+    "title": null,
+    "topic": "SOCIAL_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 31,
+    "number": 4,
+    "text": "Nykyään sosiaalinen media tuo oman lisänsä sosiaalisiin suhteisiin. Parhaimmillaan sosiaalinen media luo lisää mahdollisuuksia yhteydenpitoon ja verkostoitumiseen. Kääntöpuolena se altistaa epärealistisille odotuksille ja saattaa lisätä yksinäisyyden kokemusta.",
+    "title": null,
+    "topic": "SOCIAL_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 32,
+    "number": 5,
+    "text": "Sosiaalisia taitoja voi harjoitella. Sosiaaliset taidot tarkoittavat ensisijaisesti kykyä olla muiden kanssa. Sosiaalisista taidoista on kyse esimerkiksi silloin, kun tapaamme uusia ihmisiä ja alamme jutella heidän kanssaan.",
+    "title": null,
+    "topic": "SOCIAL_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  },
+  {
+    "id": 33,
+    "number": 6,
+    "text": "Koskaan ei ole liian myöhäistä opetella tai kehittää omia sosiaalisia taitojaan. Erilaiset vuorovaikutustilanteet tarjoavat oivallisia mahdollisuuksia näiden taitojen harjoitteluun ja testaamiseen.",
+    "title": null,
+    "topic": "SOCIAL_LIFE",
+    "createdAt": "2025-02-04T20:06:05.371Z",
+    "updatedAt": "2025-02-04T20:06:05.371Z"
+  }
+]
