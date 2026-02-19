@@ -1,4 +1,3 @@
-// Fronpage of the app with menu
 import React, { useLayoutEffect } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { useFocusEffect, useNavigation } from '@react-navigation/native';
@@ -8,12 +7,7 @@ import ShadedButtonSquare from '../../components/common/ShadedButtonSquare';
 import { NavigationContext } from '../../navigation/NavigationContext';
 import AuthStore from '../../stores/AuthStore';
 import NotificationStore from '../../stores/NotificationStore';
-import QuestionnaireStore from '../../stores/QuestionnaireStore';
-import Toast from 'react-native-root-toast';
-import PlanStore from '../../stores/planStore';
-//import apiAgent from '../../api/apiAgent';
 import { TouchableOpacity } from 'react-native-gesture-handler';
-import ResponseQueueStore from '../../stores/ResponseQueueStore';
 import type { StackParamList } from '../../types/Navigation';
 import type { StackNavigationProp } from '@react-navigation/stack';
 
@@ -53,89 +47,9 @@ const MainMenuScreen = () => {
     });
   }, [navigation]);
 
-  /** Initializes data before rerouting or resolves errors. */
-  async function reRouteInitializer() {
-    await Promise.all([
-      // TODO, restore when backend has been implemented
-      //ResponseQueueStore.sendRequests(),
-      QuestionnaireStore.getSurveyAnswers(),
-      QuestionnaireStore.getSurveys(),
-      PlanStore.initialize(),
-    ]).catch((e) => {
-      Toast.show('Palvelimeen ei saatu yhteyttä', {
-        position: Toast.positions.CENTER,
-      });
-      NotificationStore.reRouteData = undefined;
-      return;
-    });
-    //.then(reRouter);
-    // Rerouting is currently disabled, since its functionality hasnt been verified after version upgrades
-  }
-
-  /** Attempts to send old requests from phone's memory and then empties queue in memory.  */
-  async function sendOldRequests() {
-    try {
-      const response = await QuestionnaireStore.updateStore(
-        await ResponseQueueStore.sendRequests()
-      );
-      if (response) await ResponseQueueStore.resetRequests();
-    } catch (error) {
-      console.log(`Error sending the requests: ${error}`);
-    }
-  }
-
-  // Rerouting is currently disabled, since its functionality hasnt been verified after version upgrades
-  /** Reroutes to survey or tracking-screens if app is opened from a notification 
-  async function reRouter() {
-    if (NotificationStore.reRouteData) {
-      const reference = NotificationStore.reRouteData;
-      switch (reference.type) {
-        case 'kartoitus':
-          navigation.navigate(reference.route);
-          break;
-        case 'seuranta':
-          const plan = PlanStore.plans.find(
-            (plan) => plan.questionId === reference.planQuestionId
-          );
-          if (!plan) {
-            Toast.show('Suunnitelmaa ei löytynyt.', {
-              position: Toast.positions.CENTER,
-            });
-            NotificationStore.reRouteData = undefined;
-            return;
-          }
-          try {
-            const question = await apiAgent.Survey.getQuestion(plan.questionId);
-            const previousAnswerValue = QuestionnaireStore.savedData
-              .find((q) => q.questionId == plan.questionId)
-              ?.answers.slice(-1)[0].answer;
-            navigation.navigate(reference.route, {
-              previousAnswer: previousAnswerValue,
-              question: question,
-              plan: plan,
-            });
-          } catch (e) {
-            Toast.show('Kysymyksen haku epäonnistui', {
-              position: Toast.positions.CENTER,
-            });
-          }
-          break;
-        case 'muistutus':
-          navigation.navigate(reference.route);
-          break;
-        default:
-          break;
-      }
-    }
-    NotificationStore.reRouteData = undefined;
-  } */
-
   React.useEffect(() => {
     AuthStore.getUserData();
-    // TODO, restore when backend has been implemented
-    //sendOldRequests();
     if (NotificationStore.reRouteData) {
-      //reRouteInitializer();
       return;
     }
   }, [NotificationStore.reRouteData]);
@@ -152,7 +66,7 @@ const MainMenuScreen = () => {
       <ShadedButtonSquare
         icon={icon}
         onPress={() => {
-          navigation.navigate(route as any); // TODO fix typing
+          navigation.navigate(route as any);
         }}
         text={text}
         numberOfLines={numberofLines}
