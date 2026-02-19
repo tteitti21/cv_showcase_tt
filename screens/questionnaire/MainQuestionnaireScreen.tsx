@@ -10,7 +10,6 @@ import QuestionnaireStore from '../../stores/QuestionnaireStore';
 import { LogoCommon } from '../../components/common';
 import ProgressBarButton from '../../components/Questionnaire/ProgressBarButton';
 import PlanStore from '../../stores/planStore';
-//import apiAgent from '../../api/apiAgent';
 import { ScrollView } from 'react-native-gesture-handler';
 import { toJS } from 'mobx';
 import type { StackParamList } from '../../types/Navigation';
@@ -103,7 +102,6 @@ function MainQuestionnaireScreen() {
                       title={`${plan.title}`}
                       onPress={async () => {
                         try {
-                          // TODO, restore when backend has been implemented
                           //const question = await apiAgent.Survey.getQuestion(plan.questionId);
                           const question =
                             QuestionnaireStore.survey.questions.find(
